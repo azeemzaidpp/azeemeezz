@@ -1,0 +1,5217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AZEEM ZAID - Creative Developer | Designer | Digital Creator</title>
+  <meta name="description"
+    content="Azeem Zaid is a creative developer, designer and digital creator crafting high-performance websites, bold brand identities and cinematic video edits. Explore projects, services and get in touch.">
+  <meta name="keywords"
+    content="Azeem Zaid, creative developer, web developer, graphic designer, video editor, portfolio, digital creator">
+  <meta name="author" content="Azeem Zaid">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050807">
+  <link rel="canonical" href="https://azeemzaid.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AZEEM ZAID — Creative Developer & Digital Creator">
+  <meta property="og:description"
+    content="High-performance websites, bold brand visuals and cinematic edits. Code × Design × Motion.">
+  <meta property="og:url" content="https://azeemzaid.dev/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AZEEM ZAID — Creative Developer & Digital Creator">
+  <meta name="twitter:description" content="High-performance websites, bold brand visuals and cinematic edits.">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050807'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='bold' fill='%2300ff88' text-anchor='middle'%3EAZ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Azeem Zaid","url":"https://azeemzaid.dev/","jobTitle":"Creative Developer, Designer & Digital Creator","email":"mailto:hello@azeemzaid.dev","knowsAbout":["Web Development","UI/UX Design","Graphic Design","Video Editing","Motion Design"],"sameAs":["https://www.instagram.com/","https://www.youtube.com/","https://github.com/","https://www.linkedin.com/","https://x.com/","https://dribbble.com/"]}
+</script>
+  <style>
+    /* ============ 1. TOKENS & THEMES ============ */
+    :root {
+      --bg: #050807;
+      --bg-soft: #0a0f0d;
+      --card: rgba(255, 255, 255, .035);
+      --card-strong: rgba(12, 18, 15, .66);
+      --border: rgba(255, 255, 255, .09);
+      --border-neon: rgba(0, 255, 136, .35);
+      --text: #e9f6ee;
+      --muted: #9db4a6;
+      --neon: #00ff88;
+      --neon-2: #a4ff4f;
+      --neon-soft: rgba(0, 255, 136, .12);
+      --grad: linear-gradient(100deg, #00ff88, #a4ff4f);
+      --danger: #ff5d7a;
+      --glow: 0 0 24px rgba(0, 255, 136, .35);
+      --glass-blur: blur(18px) saturate(150%);
+      --radius: 18px;
+      --nav-h: 74px;
+      --font-head: 'Space Grotesk', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --ease: cubic-bezier(.22, 1, .36, 1);
+    }
+
+    [data-theme="light"] {
+      --bg: #f3f7f4;
+      --bg-soft: #ffffff;
+      --card: rgba(255, 255, 255, .72);
+      --card-strong: rgba(255, 255, 255, .82);
+      --border: rgba(10, 25, 16, .11);
+      --border-neon: rgba(0, 160, 90, .45);
+      --text: #0d1512;
+      --muted: #54685c;
+      --neon: #00a85c;
+      --neon-2: #4c9a00;
+      --neon-soft: rgba(0, 168, 92, .1);
+      --grad: linear-gradient(100deg, #00c973, #7ed321);
+      --glow: 0 8px 28px rgba(0, 168, 92, .22);
+    }
+
+    /* ============ 2. BASE ============ */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      overflow-x: hidden;
+      transition: background .45s ease, color .45s ease;
+      -webkit-font-smoothing: antialiased
+    }
+
+    body.loading,
+    body.menu-open,
+    body.modal-open {
+      overflow: hidden
+    }
+
+    ::selection {
+      background: var(--neon);
+      color: #04120a
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg)
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(var(--neon), var(--neon-2));
+      border-radius: 99px;
+      border: 2px solid var(--bg)
+    }
+
+    img,
+    svg {
+      display: block;
+      max-width: 100%
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: 0;
+      cursor: pointer
+    }
+
+    ul {
+      list-style: none
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--neon);
+      outline-offset: 3px;
+      border-radius: 6px
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin-inline: auto;
+      padding-inline: clamp(20px, 5vw, 40px)
+    }
+
+    .section {
+      position: relative;
+      padding: 112px 0;
+      scroll-margin-top: calc(var(--nav-h) + 14px);
+      z-index: 1
+    }
+
+    .skip-link {
+      position: fixed;
+      top: -60px;
+      left: 16px;
+      z-index: 2000;
+      background: var(--neon);
+      color: #04120a;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: top .3s
+    }
+
+    .skip-link:focus {
+      top: 14px
+    }
+
+    /* ============ 3. BACKGROUND FX ============ */
+    #bg-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none
+    }
+
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(110px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: .16
+    }
+
+    .orb-1 {
+      width: 520px;
+      height: 520px;
+      background: #00ff88;
+      top: -160px;
+      right: -140px;
+      animation: drift 26s ease-in-out infinite alternate
+    }
+
+    .orb-2 {
+      width: 460px;
+      height: 460px;
+      background: #59ff00;
+      bottom: -180px;
+      left: -160px;
+      animation: drift 32s ease-in-out infinite alternate-reverse
+    }
+
+    [data-theme="light"] .orb {
+      opacity: .14
+    }
+
+    @keyframes drift {
+      from {
+        transform: translate(0, 0) scale(1)
+      }
+
+      to {
+        transform: translate(-70px, 60px) scale(1.15)
+      }
+    }
+
+    .noise {
+      position: fixed;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      opacity: .05;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E")
+    }
+
+    [data-theme="light"] .noise {
+      opacity: .035
+    }
+
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      z-index: 1200;
+      background: var(--grad);
+      transform-origin: left;
+      transform: scaleX(0);
+      box-shadow: 0 0 12px rgba(0, 255, 136, .5)
+    }
+
+    /* ============ 4. LOADER ============ */
+    #loader {
+      position: fixed;
+      inset: 0;
+      z-index: 1500;
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity .7s ease, visibility .7s
+    }
+
+    #loader.done {
+      opacity: 0;
+      visibility: hidden
+    }
+
+    .loader-inner {
+      text-align: center;
+      width: min(320px, 80vw)
+    }
+
+    .loader-logo {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 22px;
+      position: relative
+    }
+
+    .loader-logo svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 0 18px rgba(0, 255, 136, .55));
+      animation: pulseLogo 1.6s ease-in-out infinite
+    }
+
+    @keyframes pulseLogo {
+
+      0%,
+      100% {
+        transform: scale(1)
+      }
+
+      50% {
+        transform: scale(1.07)
+      }
+    }
+
+    .loader-name {
+      font-family: var(--font-head);
+      font-weight: 700;
+      letter-spacing: .35em;
+      font-size: .95em;
+      margin-bottom: 22px;
+      color: var(--text)
+    }
+
+    .loader-name b {
+      color: var(--neon)
+    }
+
+    .loader-bar {
+      height: 3px;
+      background: var(--border);
+      border-radius: 99px;
+      overflow: hidden
+    }
+
+    #loader-fill {
+      height: 100%;
+      width: 0;
+      background: var(--grad);
+      border-radius: 99px;
+      box-shadow: 0 0 14px rgba(0, 255, 136, .6);
+      transition: width .25s ease
+    }
+
+    #loader-pct {
+      font-family: var(--font-mono);
+      font-size: .75rem;
+      color: var(--muted);
+      margin-top: 12px;
+      display: block
+    }
+
+    /* ============ 5. BUTTONS / SHARED ============ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 30px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: .95rem;
+      font-family: var(--font-head);
+      letter-spacing: .02em;
+      position: relative;
+      overflow: hidden;
+      transition: transform .3s var(--ease), box-shadow .3s, background .3s, border-color .3s;
+      white-space: nowrap
+    }
+
+    .btn svg {
+      width: 17px;
+      height: 17px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex: none
+    }
+
+    .btn-primary {
+      background: var(--grad);
+      color: #04140b;
+      box-shadow: var(--glow)
+    }
+
+    .btn-primary::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -80%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .5), transparent);
+      transform: skewX(-20deg);
+      transition: left .6s ease
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 42px rgba(0, 255, 136, .5)
+    }
+
+    .btn-primary:hover::after {
+      left: 130%
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--border-neon);
+      color: var(--text);
+      background: transparent
+    }
+
+    .btn-ghost:hover {
+      background: var(--neon-soft);
+      transform: translateY(-3px);
+      border-color: var(--neon)
+    }
+
+    .btn-sm {
+      padding: 10px 22px;
+      font-size: .85rem
+    }
+
+    .glass {
+      background: var(--card-strong);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border);
+      border-radius: var(--radius)
+    }
+
+    .sec-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 60px
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: .74rem;
+      letter-spacing: .34em;
+      text-transform: uppercase;
+      color: var(--neon);
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px
+    }
+
+    .kicker::before,
+    .kicker::after {
+      content: "";
+      width: 34px;
+      height: 1px;
+      background: var(--border-neon)
+    }
+
+    .sec-head h2,
+    .about-copy h2 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: clamp(1.9rem, 4.4vw, 2.9rem);
+      line-height: 1.15;
+      letter-spacing: -.02em
+    }
+
+    .grad-text {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent
+    }
+
+    .sec-sub {
+      color: var(--muted);
+      margin-top: 14px;
+      font-size: 1rem
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-neon);
+      background: var(--neon-soft);
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--neon)
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--neon);
+      box-shadow: 0 0 10px var(--neon);
+      animation: blink 1.8s ease-in-out infinite
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: .35
+      }
+    }
+
+    /* reveal */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity .9s var(--ease), transform .9s var(--ease);
+      transition-delay: var(--d, 0s)
+    }
+
+    [data-reveal="left"] {
+      transform: translateX(-40px)
+    }
+
+    [data-reveal="right"] {
+      transform: translateX(40px)
+    }
+
+    [data-reveal="scale"] {
+      transform: scale(.92)
+    }
+
+    [data-reveal].in-view {
+      opacity: 1;
+      transform: none
+    }
+
+    .fade-item {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity .9s var(--ease), transform .9s var(--ease);
+      transition-delay: var(--d, 0s)
+    }
+
+    body.loaded .fade-item {
+      opacity: 1;
+      transform: none
+    }
+
+    /* ============ 6. NAV ============ */
+    #header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1100;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      transition: background .35s, box-shadow .35s, border-color .35s;
+      border-bottom: 1px solid transparent
+    }
+
+    #header.scrolled {
+      background: var(--card-strong);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border-bottom-color: var(--border);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, .25)
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.02rem;
+      letter-spacing: .06em
+    }
+
+    .logo-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      border: 1px solid var(--border-neon);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: .8rem;
+      color: var(--neon);
+      background: var(--neon-soft);
+      box-shadow: 0 0 16px rgba(0, 255, 136, .22);
+      transition: transform .3s
+    }
+
+    .logo:hover .logo-mark {
+      transform: rotate(-8deg) scale(1.06)
+    }
+
+    .logo em {
+      font-style: normal;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 6px
+    }
+
+    .nav-link {
+      position: relative;
+      padding: 9px 13px;
+      font-size: .88rem;
+      font-weight: 500;
+      color: var(--muted);
+      border-radius: 9px;
+      transition: color .25s
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 13px;
+      right: 13px;
+      bottom: 4px;
+      height: 2px;
+      background: var(--grad);
+      border-radius: 2px;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .3s var(--ease)
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--text)
+    }
+
+    .nav-link.active {
+      color: var(--neon)
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      transform: scaleX(1)
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    #theme-toggle {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      background: var(--card);
+      transition: border-color .3s, transform .3s, box-shadow .3s
+    }
+
+    #theme-toggle:hover {
+      border-color: var(--neon);
+      transform: rotate(15deg);
+      box-shadow: 0 0 16px rgba(0, 255, 136, .25)
+    }
+
+    #theme-toggle svg {
+      width: 19px;
+      height: 19px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .icon-moon {
+      display: none
+    }
+
+    [data-theme="light"] .icon-moon {
+      display: block
+    }
+
+    [data-theme="light"] .icon-sun {
+      display: none
+    }
+
+    #menu-btn {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      position: relative;
+      z-index: 1300
+    }
+
+    #menu-btn span {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      height: 2px;
+      background: var(--text);
+      border-radius: 2px;
+      transition: .35s var(--ease)
+    }
+
+    #menu-btn span:nth-child(1) {
+      top: 15px
+    }
+
+    #menu-btn span:nth-child(2) {
+      top: 21px
+    }
+
+    #menu-btn span:nth-child(3) {
+      top: 27px
+    }
+
+    body.menu-open #menu-btn span:nth-child(1) {
+      top: 21px;
+      transform: rotate(45deg);
+      background: var(--neon)
+    }
+
+    body.menu-open #menu-btn span:nth-child(2) {
+      opacity: 0
+    }
+
+    body.menu-open #menu-btn span:nth-child(3) {
+      top: 21px;
+      transform: rotate(-45deg);
+      background: var(--neon)
+    }
+
+    #menu-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1190;
+      background: rgba(0, 0, 0, .55);
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      visibility: hidden;
+      transition: .4s
+    }
+
+    body.menu-open #menu-backdrop {
+      opacity: 1;
+      visibility: visible
+    }
+
+    #mobile-menu {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1200;
+      width: min(400px, 86vw);
+      background: var(--card-strong);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border-left: 1px solid var(--border);
+      padding: calc(var(--nav-h) + 26px) 34px 34px;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(102%);
+      transition: transform .5s var(--ease);
+      visibility: hidden
+    }
+
+    body.menu-open #mobile-menu {
+      transform: none;
+      visibility: visible
+    }
+
+    .m-link {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      padding: 13px 0;
+      font-family: var(--font-head);
+      font-size: 1.35rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity .45s var(--ease), transform .45s var(--ease), color .25s;
+      transition-delay: 0s
+    }
+
+    .m-link small {
+      font-family: var(--font-mono);
+      font-size: .68rem;
+      color: var(--neon)
+    }
+
+    .m-link:hover {
+      color: var(--neon)
+    }
+
+    body.menu-open .m-link {
+      opacity: 1;
+      transform: none;
+      transition-delay: calc(.08s + var(--i)*.055s)
+    }
+
+    .m-foot {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px
+    }
+
+    .m-socials {
+      display: flex;
+      gap: 10px
+    }
+
+    /* ============ 7. HERO ============ */
+    .hero {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: calc(var(--nav-h) + 46px) 0 70px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
+      background-size: 54px 54px;
+      -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 28%, #000 25%, transparent 74%);
+      mask-image: radial-gradient(ellipse 85% 75% at 50% 28%, #000 25%, transparent 74%);
+      opacity: .55;
+      pointer-events: none
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 48px;
+      align-items: center;
+      position: relative
+    }
+
+    .hero h1 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -.02em;
+      margin: 22px 0 18px
+    }
+
+    .h1-small {
+      display: block;
+      font-size: clamp(1rem, 2.2vw, 1.35rem);
+      letter-spacing: .42em;
+      color: var(--muted);
+      font-weight: 500;
+      margin-bottom: 12px
+    }
+
+    .h1-name {
+      display: block;
+      font-size: clamp(2.7rem, 7.2vw, 5.1rem)
+    }
+
+    .h1-name .ltr {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(46px) rotate(5deg);
+      transition: opacity .7s var(--ease), transform .7s var(--ease);
+      transition-delay: calc(.25s + var(--i)*.055s)
+    }
+
+    body.loaded .h1-name .ltr {
+      opacity: 1;
+      transform: none
+    }
+
+    .h1-name .grad-word {
+      display: inline-block;
+      background: var(--grad);
+      background-size: 220% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 22px rgba(0, 255, 136, .35));
+      animation: sheen 5.5s linear infinite;
+      opacity: 0;
+      transform: translateY(46px);
+      transition: opacity .8s var(--ease) .6s, transform .8s var(--ease) .6s
+    }
+
+    body.loaded .h1-name .grad-word {
+      opacity: 1;
+      transform: none
+    }
+
+    @keyframes sheen {
+      to {
+        background-position: 220% 0
+      }
+    }
+
+    .hero-sub {
+      font-family: var(--font-head);
+      font-size: clamp(1rem, 2.3vw, 1.3rem);
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center
+    }
+
+    .hero-sub i {
+      font-style: normal;
+      color: var(--neon);
+      text-shadow: 0 0 12px rgba(0, 255, 136, .6)
+    }
+
+    .typed-line {
+      font-family: var(--font-mono);
+      font-size: .86rem;
+      color: var(--muted);
+      margin: 14px 0 18px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-height: 1.5em
+    }
+
+    .typed-line .prompt {
+      color: var(--neon)
+    }
+
+    #typed {
+      color: var(--text)
+    }
+
+    .caret {
+      width: 9px;
+      height: 1.05em;
+      background: var(--neon);
+      box-shadow: 0 0 10px rgba(0, 255, 136, .7);
+      animation: caret 1s steps(1) infinite
+    }
+
+    @keyframes caret {
+      50% {
+        opacity: 0
+      }
+    }
+
+    .hero-desc {
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 32px
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 40px
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    .stat {
+      padding: 14px 22px;
+      border-radius: 16px;
+      min-width: 118px
+    }
+
+    .stat strong {
+      display: block;
+      font-family: var(--font-head);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--neon);
+      line-height: 1.1;
+      text-shadow: 0 0 18px rgba(0, 255, 136, .35)
+    }
+
+    .stat span {
+      font-size: .7rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted)
+    }
+
+    .hero-visual {
+      display: flex;
+      justify-content: center
+    }
+
+    .avatar-stage {
+      position: relative;
+      width: clamp(240px, 30vw, 340px);
+      aspect-ratio: 1
+    }
+
+    .avatar-glow {
+      position: absolute;
+      inset: -18%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0, 255, 136, .22), transparent 65%);
+      filter: blur(20px)
+    }
+
+    .ring {
+      position: absolute;
+      inset: -12px;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg, transparent 0 24%, var(--neon) 33%, #d4ff5e 39%, transparent 47% 100%);
+      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+      mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+      animation: spin 5.5s linear infinite;
+      filter: drop-shadow(0 0 10px rgba(0, 255, 136, .55))
+    }
+
+    .orbit {
+      position: absolute;
+      inset: -36px;
+      border-radius: 50%;
+      border: 1px dashed var(--border-neon);
+      animation: spin 28s linear infinite reverse
+    }
+
+    .orbit::before {
+      content: "";
+      position: absolute;
+      top: -5px;
+      left: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--neon);
+      box-shadow: 0 0 14px var(--neon)
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    .avatar {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #08120c;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, .5)
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .avatar svg {
+      display: none
+    }
+
+    .avatar.img-error img {
+      display: none
+    }
+
+    .avatar.img-error svg {
+      display: block;
+      width: 100%;
+      height: 100%
+    }
+
+    .chip {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 16px;
+      border-radius: 14px;
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      font-weight: 500;
+      white-space: nowrap;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, .35);
+      animation: float 6s ease-in-out infinite
+    }
+
+    .chip svg {
+      width: 15px;
+      height: 15px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .chip-1 {
+      top: 6%;
+      left: -16%;
+      animation-delay: .2s
+    }
+
+    .chip-2 {
+      top: 44%;
+      right: -15%;
+      animation-delay: 1.4s
+    }
+
+    .chip-3 {
+      bottom: 7%;
+      left: -9%;
+      animation-delay: 2.6s
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-13px)
+      }
+    }
+
+    .scroll-cue {
+      position: absolute;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: .62rem;
+      letter-spacing: .3em;
+      text-transform: uppercase
+    }
+
+    .mouse {
+      width: 24px;
+      height: 38px;
+      border: 2px solid var(--border-neon);
+      border-radius: 14px;
+      position: relative
+    }
+
+    .mouse::before {
+      content: "";
+      position: absolute;
+      top: 7px;
+      left: 50%;
+      width: 4px;
+      height: 8px;
+      margin-left: -2px;
+      border-radius: 4px;
+      background: var(--neon);
+      animation: wheel 1.8s ease-in-out infinite
+    }
+
+    @keyframes wheel {
+      0% {
+        transform: translateY(0);
+        opacity: 1
+      }
+
+      70% {
+        transform: translateY(12px);
+        opacity: 0
+      }
+
+      100% {
+        opacity: 0
+      }
+    }
+
+    /* ============ 8. ABOUT ============ */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 64px;
+      align-items: center
+    }
+
+    .about-visual {
+      position: relative
+    }
+
+    .terminal {
+      border-radius: 20px;
+      overflow: hidden;
+      background: #0a100d;
+      border: 1px solid rgba(0, 255, 136, .2);
+      box-shadow: 0 34px 80px rgba(0, 0, 0, .45), 0 0 50px rgba(0, 255, 136, .07);
+      font-family: var(--font-mono);
+      font-size: .83rem;
+      line-height: 1.9
+    }
+
+    .term-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 18px;
+      background: rgba(255, 255, 255, .03);
+      border-bottom: 1px solid rgba(255, 255, 255, .06)
+    }
+
+    .term-head i {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%
+    }
+
+    .term-head i:nth-child(1) {
+      background: #ff5f57
+    }
+
+    .term-head i:nth-child(2) {
+      background: #febc2e
+    }
+
+    .term-head i:nth-child(3) {
+      background: #28c840
+    }
+
+    .term-head span {
+      margin-left: 10px;
+      color: #6f8577;
+      font-size: .72rem
+    }
+
+    .term-body {
+      padding: 22px 22px 26px;
+      color: #cfe4d6
+    }
+
+    .term-body .ln {
+      display: inline-block;
+      width: 26px;
+      color: #3f5347;
+      user-select: none
+    }
+
+    .tk-kw {
+      color: #00ff88
+    }
+
+    .tk-str {
+      color: #c8ff6a
+    }
+
+    .tk-var {
+      color: #ffffff
+    }
+
+    .tk-p {
+      color: #7d9486
+    }
+
+    .term-caret {
+      display: inline-block;
+      width: 8px;
+      height: 1em;
+      background: #00ff88;
+      vertical-align: -2px;
+      animation: caret 1s steps(1) infinite
+    }
+
+    .exp-badge {
+      position: absolute;
+      right: -16px;
+      bottom: -20px;
+      padding: 16px 22px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .4)
+    }
+
+    .exp-badge strong {
+      display: block;
+      font-family: var(--font-head);
+      font-size: 1.5rem;
+      color: var(--neon)
+    }
+
+    .exp-badge span {
+      font-size: .66rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted)
+    }
+
+    .about-copy .kicker {
+      margin-bottom: 14px
+    }
+
+    .about-copy .kicker::after {
+      display: none
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      margin-top: 18px
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px 24px;
+      margin: 28px 0 32px
+    }
+
+    .info-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 13px 16px;
+      border-radius: 13px;
+      border: 1px solid var(--border);
+      background: var(--card)
+    }
+
+    .info-item span {
+      font-family: var(--font-mono);
+      font-size: .64rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted)
+    }
+
+    .info-item strong {
+      font-size: .92rem;
+      font-weight: 600
+    }
+
+    .info-item strong.ok {
+      color: var(--neon);
+      display: flex;
+      align-items: center;
+      gap: 8px
+    }
+
+    .about-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    /* ============ 9. SKILLS ============ */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px 56px;
+      margin-bottom: 64px
+    }
+
+    .skill-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 11px
+    }
+
+    .skill-top h3 {
+      font-family: var(--font-head);
+      font-size: .98rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px
+    }
+
+    .skill-top h3 svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .skill-num {
+      font-family: var(--font-mono);
+      font-size: .82rem;
+      color: var(--neon)
+    }
+
+    .bar {
+      height: 8px;
+      border-radius: 99px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      overflow: hidden
+    }
+
+    .fill {
+      height: 100%;
+      width: 0;
+      border-radius: 99px;
+      background: var(--grad);
+      box-shadow: 0 0 14px rgba(0, 255, 136, .5);
+      position: relative;
+      transition: width 1.4s var(--ease);
+      transition-delay: var(--d, 0s)
+    }
+
+    .fill::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .45), transparent);
+      transform: translateX(-100%)
+    }
+
+    .skills-grid.in-view .fill::after {
+      animation: shimmer 2.6s ease-in-out infinite
+    }
+
+    @keyframes shimmer {
+
+      60%,
+      100% {
+        transform: translateX(100%)
+      }
+    }
+
+    .marquee {
+      overflow: hidden;
+      border-block: 1px solid var(--border);
+      padding: 20px 0;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+      mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marq 30s linear infinite
+    }
+
+    .marquee:hover .marquee-track {
+      animation-play-state: paused
+    }
+
+    .marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 44px;
+      padding-right: 44px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: .14em;
+      color: var(--muted);
+      white-space: nowrap
+    }
+
+    .marquee-group b {
+      color: var(--neon);
+      font-weight: 400
+    }
+
+    @keyframes marq {
+      to {
+        transform: translateX(-50%)
+      }
+    }
+
+    /* ============ 10. PROJECTS ============ */
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 44px
+    }
+
+    .filter-btn {
+      padding: 9px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      font-family: var(--font-head);
+      font-size: .84rem;
+      font-weight: 600;
+      color: var(--muted);
+      transition: .3s
+    }
+
+    .filter-btn:hover {
+      color: var(--text);
+      border-color: var(--border-neon)
+    }
+
+    .filter-btn.active {
+      background: var(--grad);
+      color: #04140b;
+      border-color: transparent;
+      box-shadow: var(--glow)
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px
+    }
+
+    .project-card {
+      border-radius: 20px;
+      overflow: hidden;
+      background: var(--card-strong);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      position: relative;
+      transition: transform .2s ease, border-color .35s, box-shadow .35s;
+      will-change: transform
+    }
+
+    .project-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgba(0, 255, 136, .1), transparent 65%);
+      opacity: 0;
+      transition: opacity .35s;
+      pointer-events: none;
+      z-index: 2
+    }
+
+    .project-card:hover {
+      border-color: var(--border-neon);
+      box-shadow: 0 26px 60px rgba(0, 0, 0, .4), 0 0 34px rgba(0, 255, 136, .12)
+    }
+
+    .project-card:hover::before {
+      opacity: 1
+    }
+
+    .project-card.hide {
+      display: none
+    }
+
+    .card-in {
+      animation: cardIn .5s var(--ease) both
+    }
+
+    @keyframes cardIn {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(.97)
+      }
+    }
+
+    .card-media {
+      aspect-ratio: 16/10;
+      overflow: hidden;
+      position: relative
+    }
+
+    .card-media svg {
+      width: 100%;
+      height: 100%;
+      transition: transform .6s var(--ease)
+    }
+
+    .project-card:hover .card-media svg {
+      transform: scale(1.06)
+    }
+
+    .card-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 55%, rgba(4, 8, 6, .55));
+      pointer-events: none
+    }
+
+    .card-body {
+      padding: 22px 22px 24px
+    }
+
+    .card-cat {
+      font-family: var(--font-mono);
+      font-size: .66rem;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--neon)
+    }
+
+    .card-body h3 {
+      font-family: var(--font-head);
+      font-size: 1.18rem;
+      font-weight: 600;
+      margin: 8px 0 8px
+    }
+
+    .card-body p {
+      font-size: .87rem;
+      color: var(--muted);
+      margin-bottom: 16px
+    }
+
+    .tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px
+    }
+
+    .tags span {
+      font-family: var(--font-mono);
+      font-size: .66rem;
+      padding: 5px 11px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      color: var(--muted)
+    }
+
+    .card-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: .86rem;
+      color: var(--neon)
+    }
+
+    .card-cta svg {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform .3s
+    }
+
+    .project-card:hover .card-cta svg {
+      transform: translateX(5px)
+    }
+
+    /* ============ 11. SERVICES ============ */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(248px, 1fr));
+      gap: 24px
+    }
+
+    .service-card {
+      position: relative;
+      padding: 34px 28px 30px;
+      border-radius: 20px;
+      background: var(--card-strong);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      transition: transform .35s var(--ease), border-color .35s, box-shadow .35s
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(0, 255, 136, .1), transparent 65%);
+      opacity: 0;
+      transition: opacity .35s;
+      pointer-events: none
+    }
+
+    .service-card::after {
+      content: attr(data-num);
+      position: absolute;
+      top: 6px;
+      right: 16px;
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 64px;
+      line-height: 1;
+      color: transparent;
+      -webkit-text-stroke: 1px var(--border);
+      transition: -webkit-text-stroke .35s;
+      pointer-events: none
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--border-neon);
+      box-shadow: 0 26px 60px rgba(0, 0, 0, .35), 0 0 30px rgba(0, 255, 136, .1)
+    }
+
+    .service-card:hover::before {
+      opacity: 1
+    }
+
+    .service-card:hover::after {
+      -webkit-text-stroke: 1px var(--border-neon)
+    }
+
+    .svc-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      background: var(--neon-soft);
+      border: 1px solid var(--border-neon);
+      margin-bottom: 22px;
+      transition: box-shadow .35s, transform .35s
+    }
+
+    .svc-icon svg {
+      width: 25px;
+      height: 25px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .service-card:hover .svc-icon {
+      box-shadow: 0 0 26px rgba(0, 255, 136, .4);
+      transform: rotate(-6deg) scale(1.05)
+    }
+
+    .service-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.14rem;
+      font-weight: 600;
+      margin-bottom: 10px
+    }
+
+    .service-card>p {
+      font-size: .87rem;
+      color: var(--muted);
+      margin-bottom: 18px
+    }
+
+    .svc-feats {
+      margin-bottom: 22px;
+      display: grid;
+      gap: 8px
+    }
+
+    .svc-feats li {
+      font-size: .83rem;
+      color: var(--muted);
+      display: flex;
+      gap: 9px;
+      align-items: center
+    }
+
+    .svc-feats li::before {
+      content: "▸";
+      color: var(--neon);
+      font-size: .8rem
+    }
+
+    .svc-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-top: 1px solid var(--border);
+      padding-top: 18px
+    }
+
+    .svc-price {
+      font-family: var(--font-mono);
+      font-size: .7rem;
+      color: var(--muted)
+    }
+
+    .svc-price b {
+      display: block;
+      font-size: .95rem;
+      color: var(--text)
+    }
+
+    .quote-btn {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: .82rem;
+      color: var(--neon);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 0;
+      transition: gap .3s
+    }
+
+    .quote-btn:hover {
+      gap: 12px
+    }
+
+    .quote-btn svg {
+      width: 14px;
+      height: 14px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    /* ============ 12. PORTFOLIO GALLERY ============ */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 225px;
+      grid-auto-flow: dense;
+      gap: 18px;
+      margin-bottom: 80px
+    }
+
+    .tile {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: border-color .35s, box-shadow .35s, transform .35s var(--ease)
+    }
+
+    .tile.tall {
+      grid-row: span 2
+    }
+
+    .tile.wide {
+      grid-column: span 2
+    }
+
+    .tile svg {
+      width: 100%;
+      height: 100%;
+      transition: transform .6s var(--ease)
+    }
+
+    .tile:hover {
+      border-color: var(--border-neon);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .4), 0 0 26px rgba(0, 255, 136, .14);
+      transform: translateY(-4px)
+    }
+
+    .tile:hover svg {
+      transform: scale(1.07)
+    }
+
+    .tile-cap {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 40px 18px 15px;
+      background: linear-gradient(180deg, transparent, rgba(3, 7, 5, .88));
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: .4s var(--ease)
+    }
+
+    .tile:hover .tile-cap,
+    .tile:focus-visible .tile-cap {
+      opacity: 1;
+      transform: none
+    }
+
+    .tile-cap h3 {
+      font-family: var(--font-head);
+      font-size: .95rem;
+      font-weight: 600;
+      color: #fff
+    }
+
+    .tile-cap span {
+      font-family: var(--font-mono);
+      font-size: .62rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: #00ff88
+    }
+
+    .tile-cap .expand {
+      width: 34px;
+      height: 34px;
+      flex: none;
+      border-radius: 10px;
+      border: 1px solid rgba(0, 255, 136, .4);
+      display: grid;
+      place-items: center;
+      background: rgba(0, 255, 136, .12)
+    }
+
+    .tile-cap .expand svg {
+      width: 15px;
+      height: 15px;
+      stroke: #00ff88;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transform: none
+    }
+
+    /* testimonials */
+    .testimonials {
+      max-width: 760px;
+      margin: 0 auto
+    }
+
+    .t-head {
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 26px
+    }
+
+    .t-viewport {
+      overflow: hidden;
+      border-radius: 22px
+    }
+
+    .t-track {
+      display: flex;
+      transition: transform .65s var(--ease)
+    }
+
+    .t-card {
+      min-width: 100%;
+      padding: 42px clamp(24px, 6vw, 56px);
+      text-align: center
+    }
+
+    .t-quote {
+      font-size: 2.6rem;
+      line-height: 1;
+      color: var(--neon);
+      font-family: Georgia, serif;
+      margin-bottom: 10px
+    }
+
+    .t-card blockquote {
+      font-size: 1.05rem;
+      color: var(--text);
+      font-weight: 500;
+      max-width: 560px;
+      margin: 0 auto 26px
+    }
+
+    .t-person {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px
+    }
+
+    .t-ava {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--grad);
+      color: #04140b;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: .9rem;
+      box-shadow: var(--glow)
+    }
+
+    .t-person div {
+      text-align: left
+    }
+
+    .t-person strong {
+      display: block;
+      font-family: var(--font-head);
+      font-size: .95rem
+    }
+
+    .t-person span {
+      font-size: .76rem;
+      color: var(--muted)
+    }
+
+    .t-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 24px
+    }
+
+    .t-arrow {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--card);
+      display: grid;
+      place-items: center;
+      transition: .3s
+    }
+
+    .t-arrow:hover {
+      border-color: var(--neon);
+      box-shadow: 0 0 16px rgba(0, 255, 136, .3)
+    }
+
+    .t-arrow svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .t-dots {
+      display: flex;
+      gap: 9px
+    }
+
+    .t-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 99px;
+      background: var(--border);
+      transition: .35s;
+      padding: 0
+    }
+
+    .t-dot.active {
+      width: 28px;
+      background: var(--grad);
+      box-shadow: 0 0 10px rgba(0, 255, 136, .5)
+    }
+
+    /* ============ 13. SOCIAL ============ */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px
+    }
+
+    .social-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 17px;
+      padding: 24px 24px;
+      border-radius: 18px;
+      background: var(--card-strong);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      transition: transform .35s var(--ease), border-color .35s, box-shadow .35s
+    }
+
+    .social-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(0, 255, 136, .12), transparent 65%);
+      opacity: 0;
+      transition: opacity .35s;
+      pointer-events: none
+    }
+
+    .social-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-neon);
+      box-shadow: 0 20px 46px rgba(0, 0, 0, .35), 0 0 24px rgba(0, 255, 136, .12)
+    }
+
+    .social-card:hover::before {
+      opacity: 1
+    }
+
+    .soc-icon {
+      width: 50px;
+      height: 50px;
+      flex: none;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: var(--neon-soft);
+      border: 1px solid var(--border-neon)
+    }
+
+    .soc-icon svg {
+      width: 22px;
+      height: 22px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .soc-info {
+      flex: 1;
+      min-width: 0
+    }
+
+    .soc-info strong {
+      display: block;
+      font-family: var(--font-head);
+      font-size: 1rem
+    }
+
+    .soc-info span {
+      font-size: .76rem;
+      color: var(--muted);
+      font-family: var(--font-mono)
+    }
+
+    .soc-follow {
+      font-family: var(--font-head);
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--neon);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap
+    }
+
+    .soc-follow svg {
+      width: 13px;
+      height: 13px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform .3s
+    }
+
+    .social-card:hover .soc-follow svg {
+      transform: translate(3px, -3px)
+    }
+
+    /* ============ 14. CONTACT ============ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 30px;
+      align-items: start
+    }
+
+    .contact-info {
+      padding: 38px 34px;
+      border-radius: 22px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .contact-info::before {
+      content: "";
+      position: absolute;
+      top: -70px;
+      right: -70px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0, 255, 136, .2), transparent 70%);
+      pointer-events: none
+    }
+
+    .contact-info h3 {
+      font-family: var(--font-head);
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 10px
+    }
+
+    .contact-info>p {
+      color: var(--muted);
+      font-size: .92rem;
+      margin-bottom: 30px
+    }
+
+    .c-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border)
+    }
+
+    .c-item:last-of-type {
+      border-bottom: 0
+    }
+
+    .c-icon {
+      width: 44px;
+      height: 44px;
+      flex: none;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      background: var(--neon-soft);
+      border: 1px solid var(--border-neon)
+    }
+
+    .c-icon svg {
+      width: 19px;
+      height: 19px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .c-item span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: .64rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 3px
+    }
+
+    .c-item a,
+    .c-item strong {
+      font-weight: 600;
+      font-size: .95rem;
+      transition: color .25s
+    }
+
+    .c-item a:hover {
+      color: var(--neon)
+    }
+
+    .c-socials {
+      display: flex;
+      gap: 10px;
+      margin-top: 26px
+    }
+
+    .c-socials a {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      background: var(--card);
+      transition: .3s
+    }
+
+    .c-socials a:hover {
+      border-color: var(--neon);
+      box-shadow: 0 0 16px rgba(0, 255, 136, .3);
+      transform: translateY(-3px)
+    }
+
+    .c-socials svg {
+      width: 17px;
+      height: 17px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .contact-form {
+      padding: 38px 34px;
+      border-radius: 22px
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px
+    }
+
+    .field {
+      margin-bottom: 18px;
+      position: relative
+    }
+
+    .field label {
+      display: block;
+      font-family: var(--font-head);
+      font-size: .82rem;
+      font-weight: 600;
+      margin-bottom: 8px
+    }
+
+    .field label i {
+      font-style: normal;
+      color: var(--neon)
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 13px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font: inherit;
+      font-size: .92rem;
+      transition: border-color .3s, box-shadow .3s, background .3s;
+      resize: vertical
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: var(--muted);
+      opacity: .7
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--neon);
+      box-shadow: 0 0 0 3px var(--neon-soft), 0 0 20px rgba(0, 255, 136, .12)
+    }
+
+    .field input.invalid,
+    .field textarea.invalid {
+      border-color: var(--danger);
+      box-shadow: 0 0 0 3px rgba(255, 93, 122, .12)
+    }
+
+    .error {
+      display: block;
+      font-size: .74rem;
+      color: var(--danger);
+      margin-top: 6px;
+      min-height: 1em
+    }
+
+    .char-count {
+      position: absolute;
+      right: 4px;
+      top: 2px;
+      font-family: var(--font-mono);
+      font-size: .66rem;
+      color: var(--muted)
+    }
+
+    .hp {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0
+    }
+
+    #submit-btn {
+      width: 100%;
+      margin-top: 6px
+    }
+
+    .btn-spinner {
+      display: none;
+      width: 17px;
+      height: 17px;
+      border: 2px solid rgba(4, 20, 11, .3);
+      border-top-color: #04140b;
+      border-radius: 50%;
+      animation: spin .7s linear infinite
+    }
+
+    #submit-btn.loading .btn-spinner {
+      display: block
+    }
+
+    #submit-btn.loading .send-ic {
+      display: none
+    }
+
+    #submit-btn:disabled {
+      opacity: .8;
+      cursor: wait;
+      transform: none
+    }
+
+    .form-success {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      padding: 0 18px;
+      margin-top: 0;
+      border-radius: 13px;
+      border: 1px solid var(--border-neon);
+      background: var(--neon-soft);
+      color: var(--neon);
+      font-size: .88rem;
+      font-weight: 500;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height .5s var(--ease), opacity .5s, padding .5s, margin .5s
+    }
+
+    .form-success.show {
+      max-height: 120px;
+      opacity: 1;
+      padding: 15px 18px;
+      margin-top: 18px
+    }
+
+    .form-success svg {
+      width: 19px;
+      height: 19px;
+      flex: none;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .form-note {
+      margin-top: 18px;
+      font-size: .78rem;
+      color: var(--muted);
+      text-align: center
+    }
+
+    .form-note a {
+      color: var(--neon);
+      font-weight: 600
+    }
+
+    /* ============ 15. FOOTER ============ */
+    footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid var(--border);
+      background: var(--card);
+      backdrop-filter: blur(10px);
+      padding: 64px 0 30px;
+      margin-top: 40px
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+      gap: 44px;
+      margin-bottom: 48px
+    }
+
+    .f-brand p {
+      color: var(--muted);
+      font-size: .88rem;
+      margin: 16px 0 22px;
+      max-width: 300px
+    }
+
+    .f-col h4 {
+      font-family: var(--font-head);
+      font-size: .82rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 18px
+    }
+
+    .f-col ul {
+      display: grid;
+      gap: 11px
+    }
+
+    .f-col a {
+      font-size: .88rem;
+      color: var(--muted);
+      transition: color .25s, padding-left .25s
+    }
+
+    .f-col a:hover {
+      color: var(--neon);
+      padding-left: 6px
+    }
+
+    .f-contact li {
+      display: flex;
+      gap: 10px;
+      font-size: .86rem;
+      color: var(--muted);
+      align-items: center
+    }
+
+    .f-contact svg {
+      width: 15px;
+      height: 15px;
+      flex: none;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: .8rem;
+      color: var(--muted)
+    }
+
+    .footer-bottom b {
+      color: var(--neon);
+      font-weight: 600
+    }
+
+    #footer-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: .8rem;
+      color: var(--neon);
+      transition: gap .3s
+    }
+
+    #footer-top:hover {
+      gap: 12px
+    }
+
+    #footer-top svg {
+      width: 14px;
+      height: 14px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    /* ============ 16. BACK TO TOP / TOASTS ============ */
+    #back-top {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 1050;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 1px solid var(--border-neon);
+      background: var(--card-strong);
+      backdrop-filter: blur(12px);
+      display: grid;
+      place-items: center;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(16px);
+      transition: .4s var(--ease);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .35)
+    }
+
+    #back-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: none
+    }
+
+    #back-top:hover {
+      box-shadow: 0 0 26px rgba(0, 255, 136, .45);
+      border-color: var(--neon);
+      transform: translateY(-4px)
+    }
+
+    #back-top svg {
+      width: 19px;
+      height: 19px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    #toast-wrap {
+      position: fixed;
+      left: 24px;
+      bottom: 24px;
+      z-index: 1400;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: min(360px, calc(100vw - 48px))
+    }
+
+    .toast {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--card-strong);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-neon);
+      border-left: 3px solid var(--neon);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .4);
+      opacity: 0;
+      transform: translateY(14px);
+      transition: .4s var(--ease)
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: none
+    }
+
+    .toast.error {
+      border-color: rgba(255, 93, 122, .5);
+      border-left-color: var(--danger)
+    }
+
+    .toast p {
+      font-size: .85rem;
+      font-weight: 500;
+      flex: 1
+    }
+
+    .toast-ic {
+      width: 22px;
+      height: 22px;
+      flex: none;
+      display: grid;
+      place-items: center
+    }
+
+    .toast-ic svg {
+      width: 19px;
+      height: 19px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .toast.error .toast-ic svg {
+      stroke: var(--danger)
+    }
+
+    .toast-x {
+      font-size: 1.15rem;
+      color: var(--muted);
+      line-height: 1;
+      padding: 2px 4px
+    }
+
+    .toast-x:hover {
+      color: var(--text)
+    }
+
+    /* ============ 17. MODALS ============ */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1300;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .35s, visibility .35s
+    }
+
+    .modal.open {
+      opacity: 1;
+      visibility: visible
+    }
+
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(2, 5, 4, .78);
+      backdrop-filter: blur(8px)
+    }
+
+    .modal-dialog {
+      position: relative;
+      width: min(860px, 100%);
+      max-height: min(88vh, 900px);
+      overflow-y: auto;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-neon);
+      border-radius: 24px;
+      box-shadow: 0 40px 100px rgba(0, 0, 0, .6), 0 0 60px rgba(0, 255, 136, .1);
+      transform: translateY(26px) scale(.97);
+      transition: transform .4s var(--ease)
+    }
+
+    .modal.open .modal-dialog {
+      transform: none
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 5;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--card-strong);
+      backdrop-filter: blur(8px);
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+      line-height: 1;
+      color: var(--text);
+      transition: .3s
+    }
+
+    .modal-close:hover {
+      border-color: var(--danger);
+      color: var(--danger);
+      transform: rotate(90deg)
+    }
+
+    .pm-media {
+      aspect-ratio: 16/9;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border)
+    }
+
+    .pm-media svg {
+      width: 100%;
+      height: 100%
+    }
+
+    .pm-body {
+      padding: 34px clamp(24px, 5vw, 44px) 40px
+    }
+
+    .pm-cat {
+      font-family: var(--font-mono);
+      font-size: .68rem;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+      color: var(--neon)
+    }
+
+    .pm-body h3 {
+      font-family: var(--font-head);
+      font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+      font-weight: 700;
+      margin: 10px 0 14px
+    }
+
+    .pm-body>p {
+      color: var(--muted);
+      font-size: .95rem;
+      margin-bottom: 26px
+    }
+
+    .pm-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 28px
+    }
+
+    .pm-meta div {
+      padding: 13px 16px;
+      border-radius: 13px;
+      border: 1px solid var(--border);
+      background: var(--card)
+    }
+
+    .pm-meta span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: .62rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted)
+    }
+
+    .pm-meta strong {
+      font-size: .9rem
+    }
+
+    .pm-body h4 {
+      font-family: var(--font-head);
+      font-size: .82rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      color: var(--text)
+    }
+
+    .pm-feats {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 26px
+    }
+
+    .pm-feats li {
+      display: flex;
+      gap: 11px;
+      font-size: .9rem;
+      color: var(--muted)
+    }
+
+    .pm-feats li::before {
+      content: "✓";
+      color: var(--neon);
+      font-weight: 700
+    }
+
+    .pm-stack {
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+      margin-bottom: 32px
+    }
+
+    .pm-stack span {
+      font-family: var(--font-mono);
+      font-size: .7rem;
+      padding: 6px 13px;
+      border-radius: 99px;
+      border: 1px solid var(--border-neon);
+      color: var(--neon);
+      background: var(--neon-soft)
+    }
+
+    .pm-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    .lightbox-dialog {
+      width: min(940px, 100%);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden
+    }
+
+    .lb-stage {
+      background: #060a08;
+      display: grid;
+      place-items: center;
+      min-height: 300px;
+      max-height: 62vh;
+      overflow: hidden
+    }
+
+    .lb-stage svg {
+      width: 100%;
+      height: 100%;
+      max-height: 62vh
+    }
+
+    .lb-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 26px;
+      border-top: 1px solid var(--border)
+    }
+
+    .lb-bar h3 {
+      font-family: var(--font-head);
+      font-size: 1.1rem
+    }
+
+    .lb-bar span {
+      font-family: var(--font-mono);
+      font-size: .66rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--neon)
+    }
+
+    .lb-nav {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .lb-count {
+      font-family: var(--font-mono);
+      font-size: .76rem;
+      color: var(--muted)
+    }
+
+    .lb-arrow {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--card);
+      display: grid;
+      place-items: center;
+      transition: .3s
+    }
+
+    .lb-arrow:hover {
+      border-color: var(--neon);
+      box-shadow: 0 0 16px rgba(0, 255, 136, .3)
+    }
+
+    .lb-arrow svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    /* ============ 18. RESPONSIVE ============ */
+    @media (max-width:1080px) {
+
+      .nav-links,
+      .nav-cta {
+        display: none
+      }
+
+      #menu-btn {
+        display: block
+      }
+    }
+
+    @media (max-width:1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 56px;
+        text-align: center
+      }
+
+      .hero-visual {
+        order: -1
+      }
+
+      .avatar-stage {
+        width: clamp(200px, 52vw, 270px)
+      }
+
+      .hero-sub,
+      .hero-cta,
+      .hero-stats,
+      .typed-line {
+        justify-content: center
+      }
+
+      .hero-desc {
+        margin-inline: auto
+      }
+
+      .scroll-cue {
+        display: none
+      }
+
+      .chip-2 {
+        display: none
+      }
+
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 70px
+      }
+
+      .about-visual {
+        order: 2;
+        max-width: 560px;
+        margin-inline: auto;
+        width: 100%
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr
+      }
+    }
+
+    @media (max-width:768px) {
+      .section {
+        padding: 84px 0
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 26px
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 190px
+      }
+
+      .form-row {
+        grid-template-columns: 1fr
+      }
+
+      .exp-badge {
+        right: 8px;
+        bottom: -18px
+      }
+    }
+
+    @media (max-width:640px) {
+      .projects-grid {
+        grid-template-columns: 1fr
+      }
+
+      .hero {
+        padding-top: calc(var(--nav-h) + 26px)
+      }
+
+      .chip-1 {
+        left: -4%
+      }
+
+      .chip-3 {
+        left: -2%
+      }
+
+      .stat {
+        flex: 1;
+        min-width: 96px;
+        padding: 12px 14px
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr
+      }
+
+      .pm-meta {
+        grid-template-columns: 1fr
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 34px
+      }
+
+      .footer-bottom {
+        justify-content: center;
+        text-align: center
+      }
+
+      #toast-wrap {
+        left: 16px;
+        bottom: 16px
+      }
+
+      #back-top {
+        right: 16px;
+        bottom: 16px
+      }
+    }
+
+    @media (max-width:560px) {
+      .gallery {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 250px
+      }
+
+      .tile.tall,
+      .tile.wide {
+        grid-column: auto;
+        grid-row: auto
+      }
+
+      .hero-cta .btn {
+        flex: 1;
+        justify-content: center
+      }
+
+      .contact-form,
+      .contact-info {
+        padding: 28px 22px
+      }
+    }
+
+    /* ============ 19. REDUCED MOTION ============ */
+    @media (prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .001s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001s !important
+      }
+
+      [data-reveal],
+      .fade-item,
+      .h1-name .ltr,
+      .h1-name .grad-word {
+        opacity: 1 !important;
+        transform: none !important
+      }
+
+      .marquee-track {
+        animation: none
+      }
+
+      .fill {
+        transition: none
+      }
+    }
+  </style>
+  <noscript>
+    <style>
+      #loader {
+        display: none
+      }
+
+      body {
+        overflow: auto !important
+      }
+
+      [data-reveal],
+      .fade-item,
+      .h1-name .ltr,
+      .h1-name .grad-word {
+        opacity: 1 !important;
+        transform: none !important
+      }
+
+      .fill {
+        width: var(--val) !important
+      }
+    </style>
+  </noscript>
+</head>
+
+<body class="loading">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- LOADER -->
+  <div id="loader" role="status" aria-label="Loading website">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <svg viewBox="0 0 84 84" aria-hidden="true">
+          <path d="M42 4 76 23v38L42 80 8 61V23Z" fill="none" stroke="#00ff88" stroke-width="2.5" /><text x="42" y="52"
+            text-anchor="middle" font-family="'Space Grotesk',Arial,sans-serif" font-size="26" font-weight="700"
+            fill="#00ff88">AZ</text>
+        </svg>
+      </div>
+      <div class="loader-name">AZEEM <b>ZAID</b></div>
+      <div class="loader-bar">
+        <div id="loader-fill"></div>
+      </div>
+      <span id="loader-pct">0%</span>
+    </div>
+  </div>
+
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header id="header">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Azeem Zaid — home">
+        <span class="logo-mark">AZ</span>
+        <span>AZEEM&nbsp;<em>ZAID</em></span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark / light mode" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire Me</a>
+        <button id="menu-btn" aria-label="Open menu" aria-expanded="false"
+          aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div id="menu-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-menu" aria-label="Mobile navigation">
+    <nav>
+      <a class="m-link nav-link" style="--i:0" href="#home"><small>01</small>Home</a>
+      <a class="m-link nav-link" style="--i:1" href="#about"><small>02</small>About</a>
+      <a class="m-link nav-link" style="--i:2" href="#skills"><small>03</small>Skills</a>
+      <a class="m-link nav-link" style="--i:3" href="#projects"><small>04</small>Projects</a>
+      <a class="m-link nav-link" style="--i:4" href="#services"><small>05</small>Services</a>
+      <a class="m-link nav-link" style="--i:5" href="#portfolio"><small>06</small>Portfolio</a>
+      <a class="m-link nav-link" style="--i:6" href="#contact"><small>07</small>Contact</a>
+    </nav>
+    <div class="m-foot">
+      <a href="#contact" class="btn btn-primary">Hire Me</a>
+      <div class="m-socials c-socials">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg
+            viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r=".5" fill="currentColor" />
+          </svg></a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg
+            viewBox="0 0 24 24">
+            <path
+              d="M22.5 6.4a3 3 0 0 0-2.1-2.1C18.5 3.8 12 3.8 12 3.8s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.4 31 31 0 0 0 1 12a31 31 0 0 0 .5 5.6 3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23 12a31 31 0 0 0-.5-5.6Z" />
+            <path d="m9.8 15.1 5.4-3.1-5.4-3.1Z" />
+          </svg></a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg
+            viewBox="0 0 24 24">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg
+            viewBox="0 0 24 24">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1.5A6 6 0 0 1 16 8Z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg></a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill fade-item" style="--d:.05s"><span class="dot"></span>Available for freelance &amp;
+            collabs</span>
+          <h1>
+            <span class="h1-small fade-item" style="--d:.15s">HI, I'M</span>
+            <span class="h1-name">
+              <span class="ltr" style="--i:0">A</span><span class="ltr" style="--i:1">Z</span><span class="ltr"
+                style="--i:2">E</span><span class="ltr" style="--i:3">E</span><span class="ltr"
+                style="--i:4">M</span>&nbsp;<span class="grad-word">ZAID</span>
+            </span>
+          </h1>
+          <p class="hero-sub fade-item" style="--d:.7s">Creative Developer <i>|</i> Designer <i>|</i> Digital Creator
+          </p>
+          <p class="typed-line fade-item" style="--d:.8s"><span class="prompt">❯</span> currently crafting:&nbsp;<span
+              id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero-desc fade-item" style="--d:.9s">I build high-performance websites, striking brand visuals and
+            cinematic edits — blending code, design and motion into digital experiences people remember.</p>
+          <div class="hero-cta fade-item" style="--d:1s">
+            <a href="#projects" class="btn btn-primary">Explore My Work <svg viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg></a>
+            <a href="#contact" class="btn btn-ghost">Contact Me <svg viewBox="0 0 24 24">
+                <path d="m22 2-7 20-4-9-9-4Z" />
+                <path d="M22 2 11 13" />
+              </svg></a>
+          </div>
+          <div class="hero-stats fade-item" style="--d:1.1s">
+            <div class="stat glass"><strong data-count="5" data-suffix="+">0+</strong><span>Years Exp.</span></div>
+            <div class="stat glass"><strong data-count="120" data-suffix="+">0+</strong><span>Projects</span></div>
+            <div class="stat glass"><strong data-count="60" data-suffix="+">0+</strong><span>Happy Clients</span></div>
+          </div>
+        </div>
+        <div class="hero-visual fade-item" style="--d:.5s">
+          <div class="avatar-stage">
+            <div class="avatar-glow" aria-hidden="true"></div>
+            <div class="orbit" aria-hidden="true"></div>
+            <div class="ring" aria-hidden="true"></div>
+            <div class="avatar" id="avatar-box">
+              <img src="./azemezz.png" alt="Portrait of Azeem Zaid"
+                onerror="document.getElementById('avatar-box').classList.add('img-error')">
+              <svg viewBox="0 0 400 400" role="img"
+                aria-hidden="true">
+                <defs>
+                  <radialGradient id="av-bg" cx="50%" cy="38%" r="75%">
+                    <stop offset="0%" stop-color="#0e2418" />
+                    <stop offset="100%" stop-color="#060a08" />
+                  </radialGradient>
+                  <linearGradient id="av-skin" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#eebd8c" />
+                    <stop offset="100%" stop-color="#d9a06b" />
+                  </linearGradient>
+                  <linearGradient id="av-hood" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#16211b" />
+                    <stop offset="100%" stop-color="#0b100d" />
+                  </linearGradient>
+                  <linearGradient id="av-neon" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#00ff88" />
+                    <stop offset="100%" stop-color="#a4ff4f" />
+                  </linearGradient>
+                  <radialGradient id="av-vig" cx="50%" cy="45%" r="72%">
+                    <stop offset="62%" stop-color="#000" stop-opacity="0" />
+                    <stop offset="100%" stop-color="#000" stop-opacity=".5" />
+                  </radialGradient>
+                  <clipPath id="av-clip">
+                    <circle cx="200" cy="200" r="200" />
+                  </clipPath>
+                  <pattern id="av-scan" width="4" height="5" patternUnits="userSpaceOnUse">
+                    <rect width="4" height="1" fill="#00ff88" opacity=".05" />
+                  </pattern>
+                </defs>
+                <circle cx="200" cy="200" r="200" fill="url(#av-bg)" />
+                <g clip-path="url(#av-clip)">
+                  <g stroke="#00ff88" stroke-opacity=".06">
+                  </g>
+                  <ellipse cx="200" cy="185" rx="130" ry="115" fill="#00ff88" opacity=".08" />
+                  <path d="M78 400c4-78 54-108 122-108s118 30 122 108Z" fill="url(#av-hood)" stroke="#223129"
+                    stroke-width="2" />
+                  <path d="M150 306c10-16 90-16 100 0-10 12-90 12-100 0Z" fill="#0c120f" />
+                  <path d="M200 320v80" stroke="url(#av-neon)" stroke-width="2" stroke-dasharray="6 6" opacity=".85" />
+                  <path d="M186 312c-2 18-2 32 0 44M214 312c2 18 2 32 0 44" stroke="#00ff88" stroke-width="3"
+                    stroke-linecap="round" fill="none" />
+                  <circle cx="186" cy="358" r="3.4" fill="#00ff88" />
+                  <circle cx="214" cy="358" r="3.4" fill="#00ff88" />
+                  <text x="200" y="388" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="19"
+                    font-weight="700" fill="#00ff88" opacity=".9">AZ</text>
+                  <path d="M178 244h44v48c0 12-44 12-44 0Z" fill="#d9a06b" />
+                  <ellipse cx="138" cy="200" rx="9" ry="13" fill="#e2ac77" />
+                  <ellipse cx="262" cy="200" rx="9" ry="13" fill="#e2ac77" />
+                  <path d="M200 120c46 0 64 36 62 76-2 42-26 70-62 70s-60-28-62-70c-2-40 16-76 62-76Z"
+                    fill="url(#av-skin)" />
+                  <path d="M136 188c-4-60 32-86 64-86s68 26 64 86c-2-36-20-52-64-50-44-2-62 14-64 50Z" fill="#14181a" />
+                  <path d="M146 214c4 38 26 58 54 58s50-20 54-58c-4 32-26 44-54 44s-50-12-54-44Z" fill="#14181a"
+                    opacity=".5" />
+                  <path d="M162 182q14-8 30-2M208 180q16-6 30 2" stroke="#14181a" stroke-width="5"
+                    stroke-linecap="round" fill="none" />
+                  <circle cx="175" cy="201" r="4.2" fill="#101413" />
+                  <circle cx="225" cy="201" r="4.2" fill="#101413" />
+                  <circle cx="176.6" cy="199.4" r="1.2" fill="#fff" />
+                  <circle cx="226.6" cy="199.4" r="1.2" fill="#fff" />
+                  <path d="M200 206q-4 14 2 18" stroke="#c98d5a" stroke-width="3" stroke-linecap="round" fill="none" />
+                  <path d="M184 240q16 12 32 0" stroke="#8a5a34" stroke-width="4" stroke-linecap="round" fill="none" />
+                  <g stroke="#00ff88" stroke-width="2.5" fill="rgba(0,255,136,.07)">
+                    <rect x="156" y="188" width="38" height="26" rx="9" />
+                    <rect x="206" y="188" width="38" height="26" rx="9" />
+                    <path d="M194 198h12M156 196l-16-4M244 196l16-4" fill="none" />
+                  </g>
+                  <path d="M132 176c-2-72 138-72 136 0" stroke="#0d1310" stroke-width="14" stroke-linecap="round"
+                    fill="none" />
+                  <path d="M132 172c0-66 136-66 136 0" stroke="url(#av-neon)" stroke-width="2" opacity=".6"
+                    fill="none" />
+                  <rect x="120" y="176" width="21" height="46" rx="10" fill="#0d1310" stroke="#00ff88"
+                    stroke-width="2" />
+                  <rect x="259" y="176" width="21" height="46" rx="10" fill="#0d1310" stroke="#00ff88"
+                    stroke-width="2" />
+                  <circle cx="130.5" cy="199" r="3" fill="#00ff88" />
+                  <circle cx="269.5" cy="199" r="3" fill="#00ff88" />
+                  <rect width="400" height="400" fill="url(#av-scan)" />
+                </g>
+                <circle cx="200" cy="200" r="200" fill="url(#av-vig)" />
+              </svg>
+            </div>
+            <div class="chip chip-1 glass"><svg viewBox="0 0 24 24">
+                <path d="m8 6-6 6 6 6M16 6l6 6-6 6" />
+              </svg>Clean Code</div>
+            <div class="chip chip-2 glass"><svg viewBox="0 0 24 24">
+                <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+              </svg>Bold Design</div>
+            <div class="chip chip-3 glass"><svg viewBox="0 0 24 24">
+                <polygon points="5 3 19 12 5 21 5 3" />
+              </svg>4K Edits</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="mouse"></div>scroll
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section" aria-label="About me">
+      <div class="container about-grid">
+        <div class="about-visual" data-reveal="left">
+          <div class="terminal">
+            <div class="term-head"><i></i><i></i><i></i><span>azeem@portfolio: ~/about.js</span></div>
+            <div class="term-body">
+              <div><span class="ln">01</span><span class="tk-kw">const</span> <span class="tk-var">azeem</span> <span
+                  class="tk-p">= {</span></div>
+              <div><span class="ln">02</span>&nbsp;&nbsp;name<span class="tk-p">:</span> <span class="tk-str">'Azeem
+                  Zaid'</span><span class="tk-p">,</span></div>
+              <div><span class="ln">03</span>&nbsp;&nbsp;role<span class="tk-p">:</span> <span class="tk-str">'Creative
+                  Developer'</span><span class="tk-p">,</span></div>
+              <div><span class="ln">04</span>&nbsp;&nbsp;base<span class="tk-p">:</span> <span class="tk-str">'kerala →
+                  Worldwide'</span><span class="tk-p">,</span></div>
+              <div><span class="ln">05</span>&nbsp;&nbsp;stack<span class="tk-p">: [</span><span
+                  class="tk-str">'React'</span><span class="tk-p">,</span> <span class="tk-str">'Node'</span><span
+                  class="tk-p">,</span> <span class="tk-str">'Figma'</span><span class="tk-p">],</span></div>
+              <div><span class="ln">06</span>&nbsp;&nbsp;passions<span class="tk-p">: [</span><span
+                  class="tk-str">'code'</span><span class="tk-p">,</span> <span class="tk-str">'design'</span><span
+                  class="tk-p">,</span> <span class="tk-str">'motion'</span><span class="tk-p">],</span></div>
+              <div><span class="ln">07</span>&nbsp;&nbsp;available<span class="tk-p">:</span> <span
+                  class="tk-kw">true</span><span class="tk-p">,</span></div>
+              <div><span class="ln">08</span><span class="tk-p">};</span></div>
+              <div><span class="ln">09</span><span class="term-caret"></span></div>
+            </div>
+          </div>
+          <div class="exp-badge glass"><strong>5+</strong><span>Years of craft</span></div>
+        </div>
+        <div class="about-copy" data-reveal="right">
+          <span class="kicker">01 · About Me</span>
+          <h2>Turning ideas into <span class="grad-text">digital reality</span></h2>
+          <p>I'm Azeem Zaid — a multidisciplinary creator who lives at the intersection of engineering and art. For over
+            five years I've helped startups, brands and creators ship products that feel as good as they look.</p>
+          <p>From pixel-perfect interfaces and scalable web apps to identity systems and cinematic edits, I obsess over
+            the details: performance, rhythm, typography and that final 1% of polish that makes work unforgettable.</p>
+          <div class="info-grid">
+            <div class="info-item"><span>Name</span><strong>Azeem Zaid</strong></div>
+            <div class="info-item"><span>Email</span><strong>Azeemzaidppp@gmail.com</strong></div>
+            <div class="info-item"><span>Location</span><strong>kerala </strong></div>
+            <div class="info-item"><span>Freelance</span><strong class="ok"><span class="dot"></span>Available
+                now</strong></div>
+          </div>
+          <div class="about-actions">
+            <button id="cv-btn" class="btn btn-primary">Download CV <svg viewBox="0 0 24 24">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+              </svg></button>
+            <a href="#contact" class="btn btn-ghost">Let's Talk <svg viewBox="0 0 24 24">
+                <path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.7a8.5 8.5 0 1 1 16.1-3.8Z" />
+              </svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section" aria-label="My skills">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <span class="kicker">02 · My Skills</span>
+          <h2>The tools behind <span class="grad-text">the magic</span></h2>
+          <p class="sec-sub">A battle-tested toolkit spanning engineering, design and motion — sharpened on 120+ real
+            projects.</p>
+        </div>
+        <div class="skills-grid" id="skills-grid" data-reveal>
+          <div class="skill">
+            <div class="skill-top">
+              <h3><svg viewBox="0 0 24 24">
+                  <path d="m8 6-6 6 6 6M16 6l6 6-6 6" />
+                </svg>HTML &amp; CSS</h3><span class="skill-num" data-count="96" data-suffix="%">0%</span>
+            </div>
+            <div class="bar">
+              <div class="fill" style="--val:96%;--d:.05s"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-top">
+              <h3><svg viewBox="0 0 24 24">
+                  <path d="M20 4H4v16h16Z" />
+                  <path d="M9 9v6c0 1-1 1.5-2 1M13 15c.5.8 3 1.2 3-.5s-3-1-3-2.5 2.5-1.3 3-.5" />
+                </svg>JavaScript / TypeScript</h3><span class="skill-num" data-count="92" data-suffix="%">0%</span>
+            </div>
+            <div class="bar">
+              <div class="fill" style="--val:92%;--d:.1s"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-top">
+              <h3><svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="2" />
+                  <ellipse cx="12" cy="12" rx="10" ry="4" />
+                  <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
+                </svg>React / Next.js</h3><span class="skill-num" data-count="88" data-suffix="%">0%</span>
+            </div>
+            <div class="bar">
+              <div class="fill" style="--val:88%;--d:.15s"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-top">
+              <h3><svg viewBox="0 0 24 24">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                </svg>UI/UX &amp; Figma</h3><span class="skill-num" data-count="90" data-suffix="%">0%</span>
+            </div>
+            <div class="bar">
+              <div class="fill" style="--val:90%;--d:.2s"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-top">
+              <h3><svg viewBox="0 0 24 24">
+                  <path d="M12 2 3 7v10l9 5 9-5V7Z" />
+                  <path d="M12 22V12M3 7l9 5 9-5" />
+                </svg>Node.js &amp; APIs</h3><span class="skill-num" data-count="84" data-suffix="%">0%</span>
+            </div>
+            <div class="bar">
+              <div class="fill" style="--val:84%;--d:.25s"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-top">
+              <h3><svg viewBox="0 0 24 24">
+                  <circle cx="13.5" cy="6.5" r="2.5" />
+                  <path d="M17 21a5 5 0 0 0-10 0" />
+                  <circle cx="6" cy="11" r="2" />
+                  <path d="M22 12a10 10 0 1 1-10-10" />
+                </svg>Graphic Design</h3><span class="skill-num" data-count="93" data-suffix="%">0%</span>
+            </div>
+            <div class="bar">
+              <div class="fill" style="--val:93%;--d:.3s"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-top">
+              <h3><svg viewBox="0 0 24 24">
+                  <rect x="2" y="4" width="20" height="16" rx="3" />
+                  <path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5" />
+                </svg>Video Editing</h3><span class="skill-num" data-count="89" data-suffix="%">0%</span>
+            </div>
+            <div class="bar">
+              <div class="fill" style="--val:89%;--d:.35s"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-top">
+              <h3><svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+                  <circle cx="12" cy="12" r="3.5" />
+                </svg>Motion &amp; 3D</h3><span class="skill-num" data-count="78" data-suffix="%">0%</span>
+            </div>
+            <div class="bar">
+              <div class="fill" style="--val:78%;--d:.4s"></div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee" data-reveal aria-label="Tools I use daily">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span>REACT</span><b>✦</b><span>NEXT.JS</span><b>✦</b><span>TAILWIND</span><b>✦</b><span>THREE.JS</span><b>✦</b><span>NODE</span><b>✦</b><span>FIGMA</span><b>✦</b><span>PHOTOSHOP</span><b>✦</b><span>PREMIERE
+                PRO</span><b>✦</b><span>AFTER EFFECTS</span><b>✦</b><span>BLENDER</span><b>✦</b><span>GIT</span><b>✦</b>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span>REACT</span><b>✦</b><span>NEXT.JS</span><b>✦</b><span>TAILWIND</span><b>✦</b><span>THREE.JS</span><b>✦</b><span>NODE</span><b>✦</b><span>FIGMA</span><b>✦</b><span>PHOTOSHOP</span><b>✦</b><span>PREMIERE
+                PRO</span><b>✦</b><span>AFTER EFFECTS</span><b>✦</b><span>BLENDER</span><b>✦</b><span>GIT</span><b>✦</b>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section" aria-label="Featured projects">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <span class="kicker">03 · Projects</span>
+          <h2>Featured <span class="grad-text">builds</span></h2>
+          <p class="sec-sub">Hand-picked case studies across web, design and video. Click any card for the full story.
+          </p>
+        </div>
+        <div class="filters" id="project-filters" data-reveal role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="web" aria-pressed="false">Web Dev</button>
+          <button class="filter-btn" data-filter="design" aria-pressed="false">Design</button>
+          <button class="filter-btn" data-filter="video" aria-pressed="false">Video</button>
+        </div>
+        <div class="projects-grid" id="projects-grid">
+
+          <article class="project-card" data-project="p1" data-cat="web" tabindex="0" role="button"
+            aria-haspopup="dialog" aria-label="Open NeoShop case study" data-reveal style="--d:.05s">
+            <div class="card-media">
+              <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img"
+                aria-label="NeoShop e-commerce interface preview">
+                <defs>
+                  <linearGradient id="c1-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#07130d" />
+                    <stop offset="100%" stop-color="#0b2416" />
+                  </linearGradient>
+                  <linearGradient id="c1-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#00ff88" />
+                    <stop offset="100%" stop-color="#a4ff4f" />
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="500" fill="url(#c1-bg)" />
+                <circle cx="640" cy="90" r="180" fill="#00ff88" opacity=".08" />
+                <rect x="70" y="70" width="660" height="360" rx="16" fill="#0d1712" stroke="#00ff88"
+                  stroke-opacity=".3" />
+                <rect x="70" y="70" width="660" height="44" rx="16" fill="#111d16" />
+                <circle cx="98" cy="92" r="5" fill="#ff5f57" />
+                <circle cx="118" cy="92" r="5" fill="#febc2e" />
+                <circle cx="138" cy="92" r="5" fill="#28c840" />
+                <rect x="300" y="82" width="200" height="20" rx="10" fill="#0a110d" />
+                <rect x="100" y="140" width="250" height="180" rx="12" fill="url(#c1-a)" opacity=".85" />
+                <rect x="120" y="160" width="90" height="12" rx="6" fill="#04140b" opacity=".5" />
+                <rect x="120" y="284" width="120" height="20" rx="10" fill="#04140b" opacity=".6" />
+                <rect x="380" y="146" width="220" height="16" rx="8" fill="#e9f6ee" opacity=".9" />
+                <rect x="380" y="176" width="300" height="10" rx="5" fill="#5c7263" />
+                <rect x="380" y="196" width="260" height="10" rx="5" fill="#5c7263" />
+                <rect x="380" y="230" width="110" height="22" rx="11" fill="#00ff88" />
+                <rect x="380" y="272" width="150" height="38" rx="19" fill="url(#c1-a)" /><text x="455" y="296"
+                  text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#04140b">ADD TO
+                  CART</text>
+                <g>
+                  <rect x="100" y="348" width="180" height="60" rx="10" fill="#111d16" stroke="#1f2f26" />
+                  <rect x="116" y="362" width="34" height="34" rx="8" fill="#00ff88" opacity=".7" />
+                  <rect x="162" y="366" width="90" height="9" rx="4" fill="#5c7263" />
+                  <rect x="162" y="384" width="60" height="9" rx="4" fill="#00ff88" opacity=".8" />
+                  <rect x="310" y="348" width="180" height="60" rx="10" fill="#111d16" stroke="#1f2f26" />
+                  <rect x="326" y="362" width="34" height="34" rx="8" fill="#a4ff4f" opacity=".7" />
+                  <rect x="372" y="366" width="90" height="9" rx="4" fill="#5c7263" />
+                  <rect x="372" y="384" width="60" height="9" rx="4" fill="#00ff88" opacity=".8" />
+                  <rect x="520" y="348" width="180" height="60" rx="10" fill="#111d16" stroke="#1f2f26" />
+                  <rect x="536" y="362" width="34" height="34" rx="8" fill="#00ff88" opacity=".4" />
+                  <rect x="582" y="366" width="90" height="9" rx="4" fill="#5c7263" />
+                  <rect x="582" y="384" width="60" height="9" rx="4" fill="#00ff88" opacity=".8" />
+                </g>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Web Development</span>
+              <h3>NeoShop — Headless E-commerce</h3>
+              <p>A lightning-fast storefront with 3D product views and a checkout that converts.</p>
+              <div class="tags"><span>Next.js</span><span>Stripe</span><span>Three.js</span></div>
+              <span class="card-cta">View case study <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-project="p2" data-cat="web" tabindex="0" role="button"
+            aria-haspopup="dialog" aria-label="Open Pulse Analytics case study" data-reveal style="--d:.1s">
+            <div class="card-media">
+              <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img"
+                aria-label="Pulse analytics dashboard preview">
+                <defs>
+                  <linearGradient id="c2-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#060d12" />
+                    <stop offset="100%" stop-color="#08170f" />
+                  </linearGradient>
+                  <linearGradient id="c2-area" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#00ff88" stop-opacity=".5" />
+                    <stop offset="100%" stop-color="#00ff88" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="500" fill="url(#c2-bg)" />
+                <circle cx="120" cy="420" r="200" fill="#00ff88" opacity=".06" />
+                <rect x="60" y="60" width="120" height="380" rx="14" fill="#0d1712" stroke="#1f2f26" />
+                <circle cx="120" cy="100" r="16" fill="#00ff88" opacity=".8" />
+                <rect x="84" y="140" width="72" height="10" rx="5" fill="#00ff88" />
+                <rect x="84" y="170" width="72" height="10" rx="5" fill="#3a4d41" />
+                <rect x="84" y="200" width="72" height="10" rx="5" fill="#3a4d41" />
+                <rect x="84" y="230" width="72" height="10" rx="5" fill="#3a4d41" />
+                <g>
+                  <rect x="210" y="60" width="150" height="80" rx="12" fill="#0d1712" stroke="#1f2f26" /><text x="230"
+                    y="94" font-family="Arial" font-size="13" fill="#7d9486">REVENUE</text><text x="230" y="122"
+                    font-family="Arial" font-size="22" font-weight="bold" fill="#00ff88">$84.2K</text>
+                  <rect x="380" y="60" width="150" height="80" rx="12" fill="#0d1712" stroke="#1f2f26" /><text x="400"
+                    y="94" font-family="Arial" font-size="13" fill="#7d9486">USERS</text><text x="400" y="122"
+                    font-family="Arial" font-size="22" font-weight="bold" fill="#e9f6ee">12,480</text>
+                  <rect x="550" y="60" width="190" height="80" rx="12" fill="#0d1712" stroke="#1f2f26" /><text x="570"
+                    y="94" font-family="Arial" font-size="13" fill="#7d9486">GROWTH</text><text x="570" y="122"
+                    font-family="Arial" font-size="22" font-weight="bold" fill="#a4ff4f">+38%</text>
+                </g>
+                <rect x="210" y="160" width="530" height="280" rx="14" fill="#0d1712" stroke="#1f2f26" />
+                <path d="M240 380 320 330 400 350 480 270 560 290 640 210 710 240 710 420 240 420Z"
+                  fill="url(#c2-area)" />
+                <path d="M240 380 320 330 400 350 480 270 560 290 640 210 710 240" fill="none" stroke="#00ff88"
+                  stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="640" cy="210" r="7" fill="#00ff88" />
+                <circle cx="640" cy="210" r="14" fill="#00ff88" opacity=".25" />
+                <g fill="#a4ff4f" opacity=".85">
+                  <rect x="250" y="200" width="16" height="30" rx="4" />
+                  <rect x="278" y="188" width="16" height="42" rx="4" />
+                  <rect x="306" y="206" width="16" height="24" rx="4" />
+                </g>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Web Development</span>
+              <h3>Pulse — Realtime Analytics</h3>
+              <p>Live dashboards streaming 50K events/min with buttery-smooth D3 charts.</p>
+              <div class="tags"><span>React</span><span>D3.js</span><span>WebSockets</span></div>
+              <span class="card-cta">View case study <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-project="p3" data-cat="design" tabindex="0" role="button"
+            aria-haspopup="dialog" aria-label="Open Aurora Identity case study" data-reveal style="--d:.15s">
+            <div class="card-media">
+              <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img"
+                aria-label="Aurora brand identity preview">
+                <defs>
+                  <linearGradient id="c3-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0a0a10" />
+                    <stop offset="100%" stop-color="#07130d" />
+                  </linearGradient>
+                  <linearGradient id="c3-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#00ff88" />
+                    <stop offset="100%" stop-color="#00c2a8" />
+                  </linearGradient>
+                  <linearGradient id="c3-b" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#a4ff4f" />
+                    <stop offset="100%" stop-color="#00ff88" />
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="500" fill="url(#c3-bg)" />
+                <circle cx="300" cy="230" r="130" fill="url(#c3-a)" opacity=".8" />
+                <circle cx="430" cy="270" r="130" fill="url(#c3-b)" opacity=".55" />
+                <circle cx="360" cy="170" r="90" fill="#e9f6ee" opacity=".12" />
+                <text x="560" y="220" font-family="'Space Grotesk',Arial,sans-serif" font-size="120" font-weight="700"
+                  fill="#e9f6ee">Aa</text>
+                <text x="562" y="260" font-family="monospace" font-size="16" fill="#00ff88"
+                  letter-spacing="6">AURORA™</text>
+                <g stroke="#e9f6ee" stroke-opacity=".25">
+                  <path d="M560 300h160M560 322h120M560 344h140" />
+                </g>
+                <g transform="translate(90,380)">
+                  <rect width="46" height="46" rx="12" fill="#00ff88" />
+                  <rect x="60" width="46" height="46" rx="12" fill="#a4ff4f" />
+                  <rect x="120" width="46" height="46" rx="12" fill="#00c2a8" />
+                  <rect x="180" width="46" height="46" rx="12" fill="#e9f6ee" />
+                  <rect x="240" width="46" height="46" rx="12" fill="#101815" stroke="#2c3b32" />
+                </g>
+                <path d="M120 120l36 62h-72Z" fill="none" stroke="#00ff88" stroke-width="4" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Graphic Design</span>
+              <h3>Aurora — Brand Identity System</h3>
+              <p>A complete visual language: logo, type, color and 60+ brand assets.</p>
+              <div class="tags"><span>Figma</span><span>Illustrator</span><span>Branding</span></div>
+              <span class="card-cta">View case study <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-project="p4" data-cat="video" tabindex="0" role="button"
+            aria-haspopup="dialog" aria-label="Open Motion Reel case study" data-reveal style="--d:.05s">
+            <div class="card-media">
+              <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img"
+                aria-label="Motion reel video preview">
+                <defs>
+                  <linearGradient id="c4-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0b0f0c" />
+                    <stop offset="100%" stop-color="#101c12" />
+                  </linearGradient>
+                  <linearGradient id="c4-a" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#00ff88" />
+                    <stop offset="100%" stop-color="#a4ff4f" />
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="500" fill="url(#c4-bg)" />
+                <g fill="#131c15">
+                  <rect x="0" y="0" width="800" height="46" />
+                  <rect x="0" y="454" width="800" height="46" />
+                </g>
+                <g fill="#0a0f0c">
+                  <rect x="20" y="10" width="44" height="26" rx="4" />
+                  <rect x="90" y="10" width="44" height="26" rx="4" />
+                  <rect x="160" y="10" width="44" height="26" rx="4" />
+                  <rect x="230" y="10" width="44" height="26" rx="4" />
+                  <rect x="300" y="10" width="44" height="26" rx="4" />
+                  <rect x="370" y="10" width="44" height="26" rx="4" />
+                  <rect x="440" y="10" width="44" height="26" rx="4" />
+                  <rect x="510" y="10" width="44" height="26" rx="4" />
+                  <rect x="580" y="10" width="44" height="26" rx="4" />
+                  <rect x="650" y="10" width="44" height="26" rx="4" />
+                  <rect x="720" y="10" width="44" height="26" rx="4" />
+                  <rect x="20" y="464" width="44" height="26" rx="4" />
+                  <rect x="90" y="464" width="44" height="26" rx="4" />
+                  <rect x="160" y="464" width="44" height="26" rx="4" />
+                  <rect x="230" y="464" width="44" height="26" rx="4" />
+                  <rect x="300" y="464" width="44" height="26" rx="4" />
+                  <rect x="370" y="464" width="44" height="26" rx="4" />
+                  <rect x="440" y="464" width="44" height="26" rx="4" />
+                  <rect x="510" y="464" width="44" height="26" rx="4" />
+                  <rect x="580" y="464" width="44" height="26" rx="4" />
+                  <rect x="650" y="464" width="44" height="26" rx="4" />
+                  <rect x="720" y="464" width="44" height="26" rx="4" />
+                </g>
+                <circle cx="400" cy="230" r="74" fill="#00ff88" opacity=".12" />
+                <circle cx="400" cy="230" r="54" fill="none" stroke="url(#c4-a)" stroke-width="4" />
+                <path d="M386 206l44 24-44 24Z" fill="#00ff88" />
+                <text x="60" y="110" font-family="monospace" font-size="17" fill="#ff5d5d">● REC</text><text x="620"
+                  y="110" font-family="monospace" font-size="17" fill="#7d9486">00:00:24:12</text>
+                <text x="400" y="345" text-anchor="middle" font-family="'Space Grotesk',Arial" font-size="26"
+                  font-weight="700" fill="#e9f6ee" letter-spacing="8">MOTION REEL '25</text>
+                <g>
+                  <rect x="90" y="386" width="620" height="8" rx="4" fill="#1c2a20" />
+                  <rect x="90" y="386" width="330" height="8" rx="4" fill="url(#c4-a)" />
+                  <rect x="416" y="376" width="4" height="28" rx="2" fill="#e9f6ee" />
+                  <rect x="90" y="406" width="180" height="6" rx="3" fill="#2c3f33" />
+                  <rect x="290" y="406" width="240" height="6" rx="3" fill="#22352a" />
+                  <rect x="550" y="406" width="160" height="6" rx="3" fill="#2c3f33" />
+                </g>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Video Editing</span>
+              <h3>Motion Reel '25 — 4K Showreel</h3>
+              <p>A 90-second cinematic cut of my best motion work — graded, keyed &amp; sound-designed.</p>
+              <div class="tags"><span>Premiere</span><span>After Effects</span><span>4K</span></div>
+              <span class="card-cta">View case study <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-project="p5" data-cat="design" tabindex="0" role="button"
+            aria-haspopup="dialog" aria-label="Open FitTrack case study" data-reveal style="--d:.1s">
+            <div class="card-media">
+              <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img"
+                aria-label="FitTrack mobile app UI preview">
+                <defs>
+                  <linearGradient id="c5-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#081009" />
+                    <stop offset="100%" stop-color="#0c1a10" />
+                  </linearGradient>
+                  <linearGradient id="c5-a" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#00ff88" />
+                    <stop offset="100%" stop-color="#a4ff4f" />
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="500" fill="url(#c5-bg)" />
+                <circle cx="620" cy="140" r="170" fill="#00ff88" opacity=".07" />
+                <rect x="250" y="50" width="190" height="400" rx="30" fill="#0d1712" stroke="#00ff88"
+                  stroke-opacity=".35" stroke-width="2" />
+                <rect x="310" y="66" width="70" height="12" rx="6" fill="#060a08" />
+                <circle cx="345" cy="180" r="58" fill="none" stroke="#1c2a20" stroke-width="12" />
+                <circle cx="345" cy="180" r="58" fill="none" stroke="url(#c5-a)" stroke-width="12"
+                  stroke-linecap="round" stroke-dasharray="270 364" transform="rotate(-90 345 180)" />
+                <text x="345" y="176" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold"
+                  fill="#e9f6ee">74%</text><text x="345" y="198" text-anchor="middle" font-family="Arial" font-size="11"
+                  fill="#7d9486">GOAL</text>
+                <rect x="278" y="270" width="134" height="12" rx="6" fill="#22352a" />
+                <rect x="278" y="270" width="96" height="12" rx="6" fill="#00ff88" />
+                <rect x="278" y="296" width="134" height="12" rx="6" fill="#22352a" />
+                <rect x="278" y="296" width="64" height="12" rx="6" fill="#a4ff4f" />
+                <rect x="278" y="336" width="62" height="52" rx="12" fill="#111d16" />
+                <rect x="350" y="336" width="62" height="52" rx="12" fill="#111d16" /><text x="309" y="368"
+                  text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold"
+                  fill="#00ff88">8.4k</text><text x="381" y="368" text-anchor="middle" font-family="Arial"
+                  font-size="15" font-weight="bold" fill="#e9f6ee">126</text>
+                <rect x="470" y="110" width="190" height="400" rx="30" fill="#0d1712" stroke="#1f2f26" stroke-width="2"
+                  transform="rotate(6 565 310)" />
+                <g transform="rotate(6 565 310)">
+                  <rect x="496" y="150" width="138" height="60" rx="14" fill="#111d16" />
+                  <path d="M506 186l18-14 14 8 16-20 14 10 20-24 22 14" fill="none" stroke="#00ff88" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="496" y="228" width="138" height="12" rx="6" fill="#22352a" />
+                  <rect x="496" y="252" width="100" height="12" rx="6" fill="#22352a" />
+                  <rect x="496" y="290" width="138" height="44" rx="22" fill="url(#c5-a)" />
+                </g>
+                <path d="M120 320l24-20 18 12 22-30 18 14 26-36" fill="none" stroke="#00ff88" stroke-width="4"
+                  stroke-linecap="round" stroke-linejoin="round" opacity=".7" />
+                <path d="M150 150c8-14 30-12 30 4 0 12-18 22-30 30-12-8-30-18-30-30 0-16 22-18 30-4Z" fill="#00ff88"
+                  opacity=".85" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">UI/UX Design</span>
+              <h3>FitTrack — Fitness App UI</h3>
+              <p>40+ screens, a full design system and a prototype users described as "addictive".</p>
+              <div class="tags"><span>Figma</span><span>Prototyping</span><span>Design System</span></div>
+              <span class="card-cta">View case study <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-project="p6" data-cat="web" tabindex="0" role="button"
+            aria-haspopup="dialog" aria-label="Open CryptoLens case study" data-reveal style="--d:.15s">
+            <div class="card-media">
+              <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img"
+                aria-label="CryptoLens 3D landing page preview">
+                <defs>
+                  <linearGradient id="c6-bg" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#050b08" />
+                    <stop offset="100%" stop-color="#0a1c11" />
+                  </linearGradient>
+                  <linearGradient id="c6-coin" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#00ff88" />
+                    <stop offset="100%" stop-color="#a4ff4f" />
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="500" fill="url(#c6-bg)" />
+                <g stroke="#00ff88" stroke-opacity=".16">
+                  <path
+                    d="M0 500 400 260 800 500M100 500 400 260 700 500M230 500 400 260 570 500M330 500 400 260 470 500M0 430h800M0 470h800M0 396h800M0 366h800M0 340h800" />
+                </g>
+                <rect x="70" y="120" width="240" height="20" rx="10" fill="#e9f6ee" opacity=".92" />
+                <rect x="70" y="156" width="190" height="20" rx="10" fill="#00ff88" />
+                <rect x="70" y="200" width="250" height="10" rx="5" fill="#5c7263" />
+                <rect x="70" y="220" width="210" height="10" rx="5" fill="#5c7263" />
+                <rect x="70" y="256" width="140" height="40" rx="20" fill="url(#c6-coin)" />
+                <rect x="226" y="256" width="110" height="40" rx="20" fill="none" stroke="#00ff88"
+                  stroke-opacity=".6" />
+                <circle cx="590" cy="190" r="86" fill="#00ff88" opacity=".14" />
+                <circle cx="590" cy="190" r="64" fill="url(#c6-coin)" />
+                <circle cx="590" cy="190" r="64" fill="none" stroke="#e9f6ee" stroke-opacity=".4" stroke-width="2" />
+                <text x="590" y="212" text-anchor="middle" font-family="Arial" font-size="58" font-weight="bold"
+                  fill="#04140b">◈</text>
+                <g>
+                  <rect x="500" y="330" width="12" height="46" rx="3" fill="#00ff88" />
+                  <rect x="504" y="320" width="4" height="66" fill="#00ff88" opacity=".5" />
+                  <rect x="524" y="344" width="12" height="32" rx="3" fill="#3a4d41" />
+                  <rect x="528" y="336" width="4" height="48" fill="#3a4d41" />
+                  <rect x="548" y="316" width="12" height="60" rx="3" fill="#00ff88" />
+                  <rect x="552" y="306" width="4" height="80" fill="#00ff88" opacity=".5" />
+                  <rect x="572" y="336" width="12" height="40" rx="3" fill="#a4ff4f" />
+                  <rect x="576" y="326" width="4" height="60" fill="#a4ff4f" opacity=".5" />
+                  <rect x="596" y="300" width="12" height="76" rx="3" fill="#00ff88" />
+                  <rect x="600" y="290" width="4" height="96" fill="#00ff88" opacity=".5" />
+                  <rect x="620" y="322" width="12" height="54" rx="3" fill="#3a4d41" />
+                  <rect x="624" y="312" width="4" height="74" fill="#3a4d41" />
+                  <rect x="644" y="286" width="12" height="90" rx="3" fill="#a4ff4f" />
+                  <rect x="648" y="276" width="4" height="110" fill="#a4ff4f" opacity=".5" />
+                </g>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">Web Development</span>
+              <h3>CryptoLens — 3D Landing Page</h3>
+              <p>An award-style landing with WebGL scenes running at a locked 60fps.</p>
+              <div class="tags"><span>Three.js</span><span>GSAP</span><span>WebGL</span></div>
+              <span class="card-cta">View case study <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="section" aria-label="Services">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <span class="kicker">04 · Services</span>
+          <h2>What I can <span class="grad-text">do for you</span></h2>
+          <p class="sec-sub">End-to-end digital craft — from the first wireframe to the final render.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card" data-num="01" data-reveal style="--d:.05s">
+            <div class="svc-icon"><svg viewBox="0 0 24 24">
+                <path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" />
+              </svg></div>
+            <h3>Website Development</h3>
+            <p>Blazing-fast, responsive websites and web apps built on modern stacks.</p>
+            <ul class="svc-feats">
+              <li>React / Next.js builds</li>
+              <li>E-commerce &amp; CMS</li>
+              <li>SEO &amp; performance tuning</li>
+            </ul>
+            <div class="svc-foot"><span class="svc-price">starting at<b>$499</b></span><button class="quote-btn"
+                data-service="Website Development">Get a quote <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></button></div>
+          </div>
+          <div class="service-card" data-num="02" data-reveal style="--d:.1s">
+            <div class="svc-icon"><svg viewBox="0 0 24 24">
+                <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                <path d="M2 2l7.586 7.586" />
+                <circle cx="11" cy="11" r="2" />
+              </svg></div>
+            <h3>Graphic Design</h3>
+            <p>Logos, identities and social kits that make brands impossible to ignore.</p>
+            <ul class="svc-feats">
+              <li>Logo &amp; brand identity</li>
+              <li>Social media kits</li>
+              <li>Print &amp; packaging</li>
+            </ul>
+            <div class="svc-foot"><span class="svc-price">starting at<b>$149</b></span><button class="quote-btn"
+                data-service="Graphic Design">Get a quote <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></button></div>
+          </div>
+          <div class="service-card" data-num="03" data-reveal style="--d:.15s">
+            <div class="svc-icon"><svg viewBox="0 0 24 24">
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5M10 9.5l5 2.5-5 2.5Z" />
+              </svg></div>
+            <h3>Video Editing</h3>
+            <p>Cinematic edits, reels and motion graphics with rhythm, grade and sound.</p>
+            <ul class="svc-feats">
+              <li>Reels, shorts &amp; YouTube</li>
+              <li>Motion graphics &amp; titles</li>
+              <li>Color grade &amp; sound design</li>
+            </ul>
+            <div class="svc-foot"><span class="svc-price">starting at<b>$199</b></span><button class="quote-btn"
+                data-service="Video Editing">Get a quote <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></button></div>
+          </div>
+          <div class="service-card" data-num="04" data-reveal style="--d:.2s">
+            <div class="svc-icon"><svg viewBox="0 0 24 24">
+                <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z" />
+                <path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9Z" />
+                <path d="M5 16l.7 1.6L7.3 18l-1.6.7L5 20.3l-.7-1.6L2.7 18l1.6-.4Z" />
+              </svg></div>
+            <h3>Digital Creativity</h3>
+            <p>Creative direction, content systems and campaigns built to be shared.</p>
+            <ul class="svc-feats">
+              <li>Content strategy</li>
+              <li>Thumbnails &amp; asset packs</li>
+              <li>Creative direction</li>
+            </ul>
+            <div class="svc-foot"><span class="svc-price">starting at<b>$249</b></span><button class="quote-btn"
+                data-service="Digital Creativity">Get a quote <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO ================= -->
+    <section id="portfolio" class="section" aria-label="Portfolio gallery">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <span class="kicker">05 · Portfolio</span>
+          <h2>Selected <span class="grad-text">visual work</span></h2>
+          <p class="sec-sub">A curated gallery of posters, covers, thumbnails and UI experiments. Click to expand.</p>
+        </div>
+        <div class="gallery" id="gallery">
+          <figure class="tile tall" tabindex="0" role="button" data-title="Neon Nights — Poster Series"
+            data-cat="Poster Design" data-reveal="scale" style="--d:.05s">
+            <svg viewBox="0 0 600 760" preserveAspectRatio="xMidYMid slice" role="img"
+              aria-label="Neon Nights poster artwork">
+              <defs>
+                <linearGradient id="g1-bg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#070b09" />
+                  <stop offset="100%" stop-color="#0c1f13" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="760" fill="url(#g1-bg)" />
+              <g stroke="#00ff88" stroke-opacity=".08">
+                <path d="M0 120h600M0 260h600M0 400h600M0 540h600M0 680h600" />
+              </g>
+              <text x="304" y="392" text-anchor="middle" font-family="'Space Grotesk',Arial" font-size="230"
+                font-weight="700" fill="#ff2d78" opacity=".45">AZ</text>
+              <text x="288" y="384" text-anchor="middle" font-family="'Space Grotesk',Arial" font-size="230"
+                font-weight="700" fill="#00e5ff" opacity=".45">AZ</text>
+              <text x="296" y="378" text-anchor="middle" font-family="'Space Grotesk',Arial" font-size="230"
+                font-weight="700" fill="#00ff88">AZ</text>
+              <rect x="120" y="430" width="360" height="4" fill="#e9f6ee" opacity=".8" />
+              <text x="300" y="486" text-anchor="middle" font-family="monospace" font-size="22" fill="#e9f6ee"
+                letter-spacing="12">NEON NIGHTS</text>
+              <text x="300" y="522" text-anchor="middle" font-family="monospace" font-size="13" fill="#7d9486"
+                letter-spacing="6">POSTER SERIES · 2025</text>
+              <g fill="#00ff88">
+                <rect x="60" y="640" width="40" height="6" />
+                <rect x="60" y="656" width="70" height="6" />
+                <rect x="60" y="672" width="26" height="6" />
+              </g>
+              <circle cx="520" cy="660" r="34" fill="none" stroke="#00ff88" stroke-width="3" />
+              <path d="M508 660l24 0M520 648l0 24" stroke="#00ff88" stroke-width="3" />
+            </svg>
+            <figcaption class="tile-cap">
+              <div><span>Poster Design</span>
+                <h3>Neon Nights Series</h3>
+              </div><span class="expand"><svg viewBox="0 0 24 24">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg></span>
+            </figcaption>
+          </figure>
+          <figure class="tile" tabindex="0" role="button" data-title="Pulse — Album Cover Art" data-cat="Cover Art"
+            data-reveal="scale" style="--d:.1s">
+            <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" role="img"
+              aria-label="Pulse album cover artwork">
+              <defs>
+                <linearGradient id="g2-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0a0d12" />
+                  <stop offset="100%" stop-color="#08140c" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="420" fill="url(#g2-bg)" />
+              <g fill="none" stroke="#00ff88">
+                <circle cx="300" cy="210" r="150" stroke-opacity=".15" />
+                <circle cx="300" cy="210" r="112" stroke-opacity=".3" />
+                <circle cx="300" cy="210" r="74" stroke-opacity=".55" />
+              </g>
+              <g stroke="#a4ff4f" stroke-width="7" stroke-linecap="round">
+                <path
+                  d="M180 210v-24M210 210v-52M240 210v-30M270 210v-70M300 210v-96M330 210v-64M360 210v-38M390 210v-56M420 210v-26" />
+                <path
+                  d="M180 214v24M210 214v52M240 214v30M270 214v70M300 214v96M330 214v64M360 214v38M390 214v56M420 214v26"
+                  stroke="#00ff88" />
+              </g>
+              <text x="300" y="382" text-anchor="middle" font-family="monospace" font-size="16" fill="#7d9486"
+                letter-spacing="8">PULSE · LP</text>
+            </svg>
+            <figcaption class="tile-cap">
+              <div><span>Cover Art</span>
+                <h3>Pulse — Album Art</h3>
+              </div><span class="expand"><svg viewBox="0 0 24 24">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg></span>
+            </figcaption>
+          </figure>
+          <figure class="tile" tabindex="0" role="button" data-title="BUILD. — YouTube Thumbnail"
+            data-cat="Thumbnail Design" data-reveal="scale" style="--d:.15s">
+            <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" role="img"
+              aria-label="YouTube thumbnail design">
+              <defs>
+                <linearGradient id="g3-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0c130d" />
+                  <stop offset="100%" stop-color="#12251a" />
+                </linearGradient>
+                <linearGradient id="g3-a" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#00ff88" />
+                  <stop offset="100%" stop-color="#a4ff4f" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="420" fill="url(#g3-bg)" />
+              <path d="M0 420L600 120v300Z" fill="#00ff88" opacity=".1" />
+              <text x="56" y="200" font-family="'Space Grotesk',Arial" font-size="110" font-weight="700"
+                fill="#e9f6ee">BUILD<tspan fill="#00ff88">.</tspan></text>
+              <text x="58" y="252" font-family="monospace" font-size="22" fill="#a4ff4f" letter-spacing="4">SHIP FASTER
+                IN 2025</text>
+              <rect x="58" y="286" width="180" height="44" rx="22" fill="url(#g3-a)" /><text x="148" y="314"
+                text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="#04140b">FULL
+                TUTORIAL</text>
+              <circle cx="480" cy="300" r="52" fill="#00ff88" opacity=".16" />
+              <circle cx="480" cy="300" r="38" fill="none" stroke="#00ff88" stroke-width="4" />
+              <path d="M470 282l30 18-30 18Z" fill="#00ff88" />
+              <path d="M420 130l60 0-14-14M480 130l-14 14" stroke="#a4ff4f" stroke-width="6" fill="none"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <figcaption class="tile-cap">
+              <div><span>Thumbnail Design</span>
+                <h3>BUILD. — YT Thumbnail</h3>
+              </div><span class="expand"><svg viewBox="0 0 24 24">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg></span>
+            </figcaption>
+          </figure>
+          <figure class="tile" tabindex="0" role="button" data-title="Mark Suite — Logo Collection"
+            data-cat="Logo Design" data-reveal="scale" style="--d:.2s">
+            <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" role="img"
+              aria-label="Logo collection grid">
+              <defs>
+                <linearGradient id="g4-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#080b09" />
+                  <stop offset="100%" stop-color="#0d1810" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="420" fill="url(#g4-bg)" />
+              <g stroke="#1e2c23">
+                <path d="M300 30v360M60 210h480" />
+              </g>
+              <path d="M165 78l46 26v52l-46 26-46-26v-52Z" fill="none" stroke="#00ff88" stroke-width="6" />
+              <path d="M448 70l-34 62h30l-22 58 62-78h-32l26-42Z" fill="#a4ff4f" />
+              <path d="M105 300c20-36 40-36 60 0s40 36 60 0" fill="none" stroke="#00ff88" stroke-width="7"
+                stroke-linecap="round" />
+              <circle cx="435" cy="300" r="44" fill="none" stroke="#e9f6ee" stroke-width="5" />
+              <ellipse cx="435" cy="300" rx="70" ry="20" fill="none" stroke="#00ff88" stroke-width="4"
+                transform="rotate(-18 435 300)" />
+              <circle cx="497" cy="278" r="8" fill="#00ff88" />
+            </svg>
+            <figcaption class="tile-cap">
+              <div><span>Logo Design</span>
+                <h3>Mark Suite Collection</h3>
+              </div><span class="expand"><svg viewBox="0 0 24 24">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg></span>
+            </figcaption>
+          </figure>
+          <figure class="tile tall" tabindex="0" role="button" data-title="Volt UI — Dark Component Kit"
+            data-cat="UI Design" data-reveal="scale" style="--d:.1s">
+            <svg viewBox="0 0 600 760" preserveAspectRatio="xMidYMid slice" role="img"
+              aria-label="Dark UI component kit preview">
+              <defs>
+                <linearGradient id="g5-bg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#070d0a" />
+                  <stop offset="100%" stop-color="#0b1a11" />
+                </linearGradient>
+                <linearGradient id="g5-a" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#00ff88" />
+                  <stop offset="100%" stop-color="#a4ff4f" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="760" fill="url(#g5-bg)" />
+              <text x="60" y="96" font-family="'Space Grotesk',Arial" font-size="44" font-weight="700"
+                fill="#e9f6ee">Volt<tspan fill="#00ff88">UI</tspan></text>
+              <text x="60" y="128" font-family="monospace" font-size="15" fill="#7d9486" letter-spacing="4">DARK KIT ·
+                V2.4</text>
+              <rect x="60" y="170" width="220" height="56" rx="28" fill="url(#g5-a)" /><text x="170" y="205"
+                text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="#04140b">Primary</text>
+              <rect x="300" y="170" width="220" height="56" rx="28" fill="none" stroke="#00ff88" stroke-width="2" />
+              <text x="410" y="205" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold"
+                fill="#00ff88">Ghost</text>
+              <rect x="60" y="260" width="460" height="14" rx="7" fill="#1c2a20" />
+              <rect x="60" y="260" width="300" height="14" rx="7" fill="url(#g5-a)" />
+              <circle cx="360" cy="267" r="16" fill="#e9f6ee" />
+              <rect x="60" y="320" width="460" height="64" rx="16" fill="#0d1712" stroke="#1f2f26" />
+              <circle cx="98" cy="352" r="14" fill="#00ff88" opacity=".8" />
+              <rect x="126" y="340" width="180" height="10" rx="5" fill="#5c7263" />
+              <rect x="126" y="358" width="120" height="10" rx="5" fill="#2c3f33" />
+              <rect x="440" y="336" width="56" height="32" rx="16" fill="#00ff88" />
+              <circle cx="480" cy="352" r="12" fill="#04140b" />
+              <g>
+                <rect x="60" y="420" width="140" height="120" rx="16" fill="#0d1712" stroke="#1f2f26" /><text x="130"
+                  y="478" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold"
+                  fill="#00ff88">98</text><text x="130" y="506" text-anchor="middle" font-family="monospace"
+                  font-size="12" fill="#7d9486">SCORE</text>
+                <rect x="220" y="420" width="140" height="120" rx="16" fill="#0d1712" stroke="#1f2f26" />
+                <path d="M240 500l24-22 18 10 22-30 20 12" fill="none" stroke="#a4ff4f" stroke-width="4"
+                  stroke-linecap="round" />
+                <rect x="380" y="420" width="140" height="120" rx="16" fill="#0d1712" stroke="#1f2f26" />
+                <circle cx="450" cy="474" r="26" fill="none" stroke="#1c2a20" stroke-width="8" />
+                <circle cx="450" cy="474" r="26" fill="none" stroke="#00ff88" stroke-width="8"
+                  stroke-dasharray="122 164" stroke-linecap="round" transform="rotate(-90 450 474)" />
+              </g>
+              <rect x="60" y="580" width="460" height="56" rx="14" fill="#0d1712" stroke="#00ff88"
+                stroke-opacity=".5" /><text x="84" y="615" font-family="monospace" font-size="16" fill="#5c7263">search
+                components…</text>
+              <rect x="470" y="594" width="34" height="28" rx="8" fill="#00ff88" opacity=".2" />
+              <g fill="#00ff88">
+                <circle cx="80" cy="690" r="8" />
+                <circle cx="110" cy="690" r="8" opacity=".6" />
+                <circle cx="140" cy="690" r="8" opacity=".3" />
+              </g>
+              <text x="520" y="696" text-anchor="end" font-family="monospace" font-size="13" fill="#7d9486">120+
+                COMPONENTS</text>
+            </svg>
+            <figcaption class="tile-cap">
+              <div><span>UI Design</span>
+                <h3>Volt UI — Component Kit</h3>
+              </div><span class="expand"><svg viewBox="0 0 24 24">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg></span>
+            </figcaption>
+          </figure>
+          <figure class="tile wide" tabindex="0" role="button" data-title="CREATE — Glitch Type Experiment"
+            data-cat="Typography" data-reveal="scale" style="--d:.15s">
+            <svg viewBox="0 0 1220 420" preserveAspectRatio="xMidYMid slice" role="img"
+              aria-label="Glitch typography experiment">
+              <defs>
+                <linearGradient id="g6-bg" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#060a08" />
+                  <stop offset="50%" stop-color="#0b1810" />
+                  <stop offset="100%" stop-color="#060a08" />
+                </linearGradient>
+              </defs>
+              <rect width="1220" height="420" fill="url(#g6-bg)" />
+              <text x="610" y="268" text-anchor="middle" font-family="'Space Grotesk',Arial" font-size="170"
+                font-weight="700" fill="#e9f6ee" letter-spacing="14">CREATE</text>
+              <g fill="#00ff88">
+                <rect x="180" y="150" width="860" height="16" opacity=".9" />
+                <rect x="240" y="236" width="380" height="12" />
+                <rect x="700" y="196" width="330" height="10" opacity=".8" />
+              </g>
+              <g fill="#060a08">
+                <rect x="180" y="150" width="90" height="16" />
+                <rect x="420" y="150" width="60" height="16" />
+                <rect x="760" y="150" width="120" height="16" />
+              </g>
+              <text x="626" y="284" text-anchor="middle" font-family="'Space Grotesk',Arial" font-size="170"
+                font-weight="700" fill="#00ff88" opacity=".22" letter-spacing="14">CREATE</text>
+              <text x="610" y="352" text-anchor="middle" font-family="monospace" font-size="17" fill="#7d9486"
+                letter-spacing="10">TYPE EXPERIMENT · 04</text>
+              <g stroke="#00ff88" stroke-width="3" fill="none">
+                <path d="M80 80h40M80 80v40M1140 340h-40M1140 340v-40" />
+              </g>
+            </svg>
+            <figcaption class="tile-cap">
+              <div><span>Typography</span>
+                <h3>CREATE — Glitch Type</h3>
+              </div><span class="expand"><svg viewBox="0 0 24 24">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="testimonials" id="testimonials" data-reveal>
+          <p class="t-head">— What clients say —</p>
+          <div class="t-viewport glass">
+            <div class="t-track" id="t-track">
+              <div class="t-card">
+                <div class="t-quote">"</div>
+                <blockquote>Azeem rebuilt our storefront and conversions jumped 38% in a month. Rare mix of engineer
+                  brain and designer eye — he just gets it.</blockquote>
+                <div class="t-person"><span class="t-ava">SM</span>
+                  <div><strong>Sarah Mitchell</strong><span>Product Lead · Nova Labs</span></div>
+                </div>
+              </div>
+              <div class="t-card">
+                <div class="t-quote">"</div>
+                <blockquote>The brand identity he crafted became our company's backbone. Every deliverable was on time,
+                  on brief and honestly above expectation.</blockquote>
+                <div class="t-person"><span class="t-ava">DK</span>
+                  <div><strong>Daniyal Khan</strong><span>Founder · Craftly</span></div>
+                </div>
+              </div>
+              <div class="t-card">
+                <div class="t-quote">"</div>
+                <blockquote>Our launch video edited by Azeem hit 2M views organically. The pacing, the grade, the sound
+                  — cinema-level attention to detail.</blockquote>
+                <div class="t-person"><span class="t-ava">ER</span>
+                  <div><strong>Emily Rao</strong><span>Marketing Director · Brightside</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="t-controls">
+            <button class="t-arrow" id="t-prev" aria-label="Previous testimonial"><svg viewBox="0 0 24 24">
+                <path d="M19 12H5M11 18l-6-6 6-6" />
+              </svg></button>
+            <div class="t-dots" id="t-dots" role="tablist" aria-label="Testimonial navigation"></div>
+            <button class="t-arrow" id="t-next" aria-label="Next testimonial"><svg viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOCIAL ================= -->
+    <section id="social" class="section" aria-label="Social media">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <span class="kicker">06 · Social Media</span>
+          <h2>Find me <span class="grad-text">online</span></h2>
+          <p class="sec-sub">Daily builds, design drops and behind-the-scenes content across the internet.</p>
+        </div>
+        <div class="social-grid">
+          <a class="social-card" href="https://www.instagram.com/azeemeezz/" target="_blank" rel="noopener noreferrer" data-reveal
+            style="--d:.05s">
+            <span class="soc-icon"><svg viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r=".5" fill="currentColor" />
+              </svg></span>
+            <span class="soc-info"><strong>Instagram</strong><span>@azeemeezz · 12.8K</span></span>
+            <span class="soc-follow">Follow <svg viewBox="0 0 24 24">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg></span>
+          </a>
+          <a class="social-card" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" data-reveal
+            style="--d:.1s">
+            <span class="soc-icon"><svg viewBox="0 0 24 24">
+                <path
+                  d="M22.5 6.4a3 3 0 0 0-2.1-2.1C18.5 3.8 12 3.8 12 3.8s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.4 31 31 0 0 0 1 12a31 31 0 0 0 .5 5.6 3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23 12a31 31 0 0 0-.5-5.6Z" />
+                <path d="m9.8 15.1 5.4-3.1-5.4-3.1Z" />
+              </svg></span>
+            <span class="soc-info"><strong>YouTube</strong><span>Azeem Zaid · 28K subs</span></span>
+            <span class="soc-follow">Subscribe <svg viewBox="0 0 24 24">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg></span>
+          </a>
+          <a class="social-card" href="https://github.com/" target="_blank" rel="noopener noreferrer" data-reveal
+            style="--d:.15s">
+            <span class="soc-icon"><svg viewBox="0 0 24 24">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg></span>
+            <span class="soc-info"><strong>GitHub</strong><span>@azeemzaid · 1.2K commits</span></span>
+            <span class="soc-follow">Star <svg viewBox="0 0 24 24">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg></span>
+          </a>
+          <a class="social-card" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" data-reveal
+            style="--d:.05s">
+            <span class="soc-icon"><svg viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1.5A6 6 0 0 1 16 8Z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg></span>
+            <span class="soc-info"><strong>LinkedIn</strong><span>in/azeemzaid · 5K+</span></span>
+            <span class="soc-follow">Connect <svg viewBox="0 0 24 24">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg></span>
+          </a>
+          <a class="social-card" href="https://x.com/" target="_blank" rel="noopener noreferrer" data-reveal
+            style="--d:.1s">
+            <span class="soc-icon"><svg viewBox="0 0 24 24">
+                <path d="M4 4l16 16M20 4 4 20" />
+              </svg></span>
+            <span class="soc-info"><strong>X / Twitter</strong><span>@azeemzaid · 9.4K</span></span>
+            <span class="soc-follow">Follow <svg viewBox="0 0 24 24">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg></span>
+          </a>
+          <a class="social-card" href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" data-reveal
+            style="--d:.15s">
+            <span class="soc-icon"><svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <path
+                  d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72M19.13 5.09c-3.72 4.35-8.94 5.66-16.88 5.85M20.99 12.84c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32" />
+              </svg></span>
+            <span class="soc-info"><strong>Dribbble</strong><span>azeemzaid · 3.1K</span></span>
+            <span class="soc-follow">Follow <svg viewBox="0 0 24 24">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <span class="kicker">07 · Contact</span>
+          <h2>Let's build something <span class="grad-text">great</span></h2>
+          <p class="sec-sub">Have a project, a brand or just an idea? My inbox is always open.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info glass" data-reveal="left">
+            <h3>Contact Information</h3>
+            <p>Fill the form or reach out directly — I usually reply within one business day.</p>
+            <div class="c-item">
+              <span class="c-icon"><svg viewBox="0 0 24 24">
+                  <rect x="2" y="4" width="20" height="16" rx="3" />
+                  <path d="m2 7 10 6L22 7" />
+                </svg></span>
+              <div><span>Email</span><a href="mailto:azeemzaidppp@gmail.com">azeemzaidppp@gmail.com</a></div>
+            </div>
+            <div class="c-item">
+              <span class="c-icon"><svg viewBox="0 0 24 24">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg></span>
+              <div><span>Based in</span><strong>kerala, in · Working worldwide</strong></div>
+            </div>
+            <div class="c-item">
+              <span class="c-icon"><svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 6v6l4 2" />
+                </svg></span>
+              <div><span>Response time</span><strong>&lt; 24 hours</strong></div>
+            </div>
+            <div class="c-item">
+              <span class="c-icon"><svg viewBox="0 0 24 24">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <path d="M22 4 12 14.01l-3-3" />
+                </svg></span>
+              <div><span>Status</span><strong class="ok"
+                  style="color:var(--neon);display:flex;align-items:center;gap:8px"><span class="dot"></span>Open for
+                  new projects</strong></div>
+            </div>
+            <div class="c-socials">
+              <a href="https://www.instagram.com/azeemeezz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg
+                  viewBox="0 0 24 24">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r=".5" fill="currentColor" />
+                </svg></a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M22.5 6.4a3 3 0 0 0-2.1-2.1C18.5 3.8 12 3.8 12 3.8s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.4 31 31 0 0 0 1 12a31 31 0 0 0 .5 5.6 3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23 12a31 31 0 0 0-.5-5.6Z" />
+                  <path d="m9.8 15.1 5.4-3.1-5.4-3.1Z" />
+                </svg></a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg
+                  viewBox="0 0 24 24">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1.5A6 6 0 0 1 16 8Z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg></a>
+            </div>
+          </div>
+          <form id="contact-form" class="contact-form glass" novalidate data-reveal="right">
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your Name <i>*</i></label>
+                <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name"
+                  aria-describedby="err-name">
+                <small class="error" id="err-name" aria-live="polite"></small>
+              </div>
+              <div class="field">
+                <label for="email">Your Email <i>*</i></label>
+                <input type="email" id="email" name="email" placeholder="john@company.com" autocomplete="email"
+                  aria-describedby="err-email">
+                <small class="error" id="err-email" aria-live="polite"></small>
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject">Subject <i>*</i></label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry — let's collaborate"
+                aria-describedby="err-subject">
+              <small class="error" id="err-subject" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="message">Message <i>*</i></label>
+              <span class="char-count" id="msg-count">0 / 1000</span>
+              <textarea id="message" name="message" rows="5" maxlength="1000"
+                placeholder="Tell me about your project, timeline and budget…"
+                aria-describedby="err-message"></textarea>
+              <small class="error" id="err-message" aria-live="polite"></small>
+            </div>
+            <input type="text" id="website" name="website" class="hp" tabindex="-1" autocomplete="off"
+              aria-hidden="true">
+            <button type="submit" id="submit-btn" class="btn btn-primary">
+              <span class="btn-label">Send Message</span>
+              <svg class="send-ic" viewBox="0 0 24 24">
+                <path d="m22 2-7 20-4-9-9-4Z" />
+                <path d="M22 2 11 13" />
+              </svg>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+            <div id="form-success" class="form-success" role="status">
+              <svg viewBox="0 0 24 24">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <path d="M22 4 12 14.01l-3-3" />
+              </svg>
+              Thanks! Your message is on its way — I'll get back to you within 24 hours.
+            </div>
+            <p class="form-note">Prefer email? Write me at <a href="mailto:azeemzaidppp@gmail.com">azeemzaidppp@gmail.com</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="f-brand">
+          <a href="#home" class="logo" aria-label="Azeem Zaid — home"><span
+              class="logo-mark">AZ</span><span>AZEEM&nbsp;<em>ZAID</em></span></a>
+          <p>Creative developer &amp; digital creator building fast websites, bold brands and cinematic stories from
+            Karachi to the world.</p>
+          <div class="c-socials">
+            <a href="https://www.instagram.com/azeemeezz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg
+                viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r=".5" fill="currentColor" />
+              </svg></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg
+                viewBox="0 0 24 24">
+                <path
+                  d="M22.5 6.4a3 3 0 0 0-2.1-2.1C18.5 3.8 12 3.8 12 3.8s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.4 31 31 0 0 0 1 12a31 31 0 0 0 .5 5.6 3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23 12a31 31 0 0 0-.5-5.6Z" />
+                <path d="m9.8 15.1 5.4-3.1-5.4-3.1Z" />
+              </svg></a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg
+                viewBox="0 0 24 24">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg></a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter"><svg
+                viewBox="0 0 24 24">
+                <path d="M4 4l16 16M20 4 4 20" />
+              </svg></a>
+          </div>
+        </div>
+        <div class="f-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">My Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Graphic Design</a></li>
+            <li><a href="#services">Video Editing</a></li>
+            <li><a href="#services">Digital Creativity</a></li>
+            <li><a href="#contact">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Get in touch</h4>
+          <ul class="f-contact">
+            <li><svg viewBox="0 0 24 24">
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m2 7 10 6L22 7" />
+              </svg><a href="mailto:azeemzaidppp@gmail.com">azeemzaidppp@gmail.com</a></li>
+            <li><svg viewBox="0 0 24 24">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>kerala, india</li>
+            <li><svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 6v6l4 2" />
+              </svg>Mon–Sat · 9am–8pm ind</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2025</span> <b>AZEEM ZAID</b> · All rights reserved · Built with 💚 &amp;
+          caffeine</span>
+        <button id="footer-top">Back to top <svg viewBox="0 0 24 24">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg></button>
+  <div id="toast-wrap" aria-live="polite"></div>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-label="Project case study">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog">
+      <button class="modal-close" data-close aria-label="Close case study">×</button>
+      <div id="project-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-label="Portfolio artwork viewer">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog lightbox-dialog">
+      <button class="modal-close" data-close aria-label="Close viewer">×</button>
+      <div class="lb-stage" id="lb-stage"></div>
+      <div class="lb-bar">
+        <div><span id="lb-cat">Design</span>
+          <h3 id="lb-title">Artwork</h3>
+        </div>
+        <div class="lb-nav">
+          <span class="lb-count" id="lb-count">1 / 6</span>
+          <button class="lb-arrow" id="lb-prev" aria-label="Previous artwork"><svg viewBox="0 0 24 24">
+              <path d="M19 12H5M11 18l-6-6 6-6" />
+            </svg></button>
+          <button class="lb-arrow" id="lb-next" aria-label="Next artwork"><svg viewBox="0 0 24 24">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+      /* ---------- helpers ---------- */
+      const $ = (s, c = document) => c.querySelector(s);
+      const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      const root = document.documentElement;
+      const ICON_CHECK = '<svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>';
+      const ICON_INFO = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>';
+
+      /* ---------- toasts ---------- */
+      const toastWrap = $('#toast-wrap');
+      function toast(msg, type) {
+        type = type || 'success';
+        if (!toastWrap) return;
+        const t = document.createElement('div');
+        t.className = 'toast ' + type;
+        t.innerHTML = '<span class="toast-ic">' + (type === 'error' ? ICON_INFO : ICON_CHECK) + '</span><p></p><button class="toast-x" aria-label="Dismiss notification">×</button>';
+        t.querySelector('p').textContent = msg;
+        toastWrap.appendChild(t);
+        requestAnimationFrame(() => t.classList.add('show'));
+        const kill = () => { t.classList.remove('show'); setTimeout(() => t.remove(), 380); };
+        t.querySelector('.toast-x').addEventListener('click', kill);
+        setTimeout(kill, 4200);
+      }
+
+      /* ---------- theme ---------- */
+      const themeMeta = $('meta[name="theme-color"]');
+      const themeBtn = $('#theme-toggle');
+      let theme = 'dark';
+      try { theme = localStorage.getItem('az-theme') || 'dark'; } catch (e) { }
+      function applyTheme(t) {
+        root.setAttribute('data-theme', t);
+        try { localStorage.setItem('az-theme', t); } catch (e) { }
+        if (themeMeta) themeMeta.setAttribute('content', t === 'light' ? '#f3f7f4' : '#050807');
+        if (themeBtn) themeBtn.setAttribute('aria-pressed', String(t === 'light'));
+        window.dispatchEvent(new CustomEvent('az:theme', { detail: t }));
+      }
+      applyTheme(theme);
+      if (themeBtn) themeBtn.addEventListener('click', () => { theme = theme === 'dark' ? 'light' : 'dark'; applyTheme(theme); toast(theme === 'light' ? 'Light mode enabled' : 'Dark mode enabled'); });
+
+      /* ---------- loader ---------- */
+      const loader = $('#loader'), loaderFill = $('#loader-fill'), loaderPct = $('#loader-pct');
+      let progress = 0, loaderDone = false;
+      function setProgress(v) { progress = Math.min(100, v); if (loaderFill) loaderFill.style.width = progress + '%'; if (loaderPct) loaderPct.textContent = Math.round(progress) + '%'; }
+      const loadTimer = setInterval(() => { if (progress < 92) setProgress(progress + Math.random() * 7 + 2); }, 90);
+      function finishLoader() {
+        if (loaderDone) return; loaderDone = true; clearInterval(loadTimer); setProgress(100);
+        setTimeout(() => {
+          document.body.classList.remove('loading');
+          document.body.classList.add('loaded');
+          if (loader) { loader.classList.add('done'); setTimeout(() => loader.remove(), 850); }
+          initScrollFX(); startTypewriter();
+        }, 350);
+      }
+      window.addEventListener('load', () => setTimeout(finishLoader, 250));
+      setTimeout(finishLoader, 3000); /* failsafe */
+
+      /* ---------- nav / mobile menu ---------- */
+      const header = $('#header'), backTop = $('#back-top'), progressBar = $('#scroll-progress');
+      const menuBtn = $('#menu-btn'), backdrop = $('#menu-backdrop');
+      function setMenu(open) { document.body.classList.toggle('menu-open', open); if (menuBtn) menuBtn.setAttribute('aria-expanded', String(open)); }
+      if (menuBtn) menuBtn.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
+      if (backdrop) backdrop.addEventListener('click', () => setMenu(false));
+      $$('#mobile-menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+      let ticking = false;
+      function onScroll() {
+        if (ticking) return; ticking = true;
+        requestAnimationFrame(() => {
+          const y = window.scrollY || 0;
+          if (header) header.classList.toggle('scrolled', y > 24);
+          const h = document.documentElement.scrollHeight - window.innerHeight;
+          if (progressBar) progressBar.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
+          if (backTop) backTop.classList.toggle('show', y > 640);
+          ticking = false;
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      const goTop = () => window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+      if (backTop) backTop.addEventListener('click', goTop);
+      const footerTop = $('#footer-top'); if (footerTop) footerTop.addEventListener('click', goTop);
+
+      /* ---------- particle canvas ---------- */
+      const canvas = $('#bg-canvas');
+      if (canvas && canvas.getContext) {
+        const ctx = canvas.getContext('2d');
+        let W = 0, H = 0, pts = [], raf = null;
+        const mouse = { x: null, y: null };
+        function neonRGB() {
+          const c = getComputedStyle(root).getPropertyValue('--neon').trim().replace('#', '');
+          const f = c.length === 3 ? c.split('').map(x => x + x).join('') : c;
+          const n = parseInt(f, 16) || 65416;
+          return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+        }
+        let rgb = neonRGB();
+        function resize() {
+          const dpr = Math.min(2, window.devicePixelRatio || 1);
+          W = window.innerWidth; H = window.innerHeight;
+          canvas.width = W * dpr; canvas.height = H * dpr;
+          canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          const count = Math.min(110, Math.floor(W * H / 16000));
+          pts = Array.from({ length: count }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .45, vy: (Math.random() - .5) * .45, r: Math.random() * 1.6 + .6 }));
+        }
+        function drawStatic() {
+          ctx.clearRect(0, 0, W, H); const r = rgb[0], g = rgb[1], b = rgb[2];
+          for (const p of pts) { ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283); ctx.fillStyle = 'rgba(' + r + ',' + g + ',' + b + ',.4)'; ctx.fill(); }
+        }
+        function step() {
+          ctx.clearRect(0, 0, W, H); const r = rgb[0], g = rgb[1], b = rgb[2];
+          for (const p of pts) {
+            p.x += p.vx; p.y += p.vy;
+            if (p.x < -20) p.x = W + 20; if (p.x > W + 20) p.x = -20; if (p.y < -20) p.y = H + 20; if (p.y > H + 20) p.y = -20;
+            if (mouse.x !== null) { const dx = p.x - mouse.x, dy = p.y - mouse.y, d = Math.hypot(dx, dy); if (d < 150 && d > .01) { p.x += dx / d * .35; p.y += dy / d * .35; } }
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283); ctx.fillStyle = 'rgba(' + r + ',' + g + ',' + b + ',.55)'; ctx.fill();
+          }
+          ctx.lineWidth = .7;
+          for (let i = 0; i < pts.length; i++) {
+            for (let j = i + 1; j < pts.length; j++) {
+              const a = pts[i], c = pts[j], dx = a.x - c.x, dy = a.y - c.y, d2 = dx * dx + dy * dy;
+              if (d2 < 16900) { const al = (1 - Math.sqrt(d2) / 130) * .32; ctx.strokeStyle = 'rgba(' + r + ',' + g + ',' + b + ',' + al + ')'; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(c.x, c.y); ctx.stroke(); }
+            }
+          }
+          if (mouse.x !== null) {
+            ctx.lineWidth = .6;
+            for (const p of pts) {
+              const dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy;
+              if (d2 < 32400) { const al = (1 - Math.sqrt(d2) / 180) * .4; ctx.strokeStyle = 'rgba(' + r + ',' + g + ',' + b + ',' + al + ')'; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
+            }
+          }
+          raf = requestAnimationFrame(step);
+        }
+        resize();
+        window.addEventListener('resize', () => { resize(); if (reduced) drawStatic(); }, { passive: true });
+        window.addEventListener('az:theme', () => { rgb = neonRGB(); if (reduced) drawStatic(); });
+        if (reduced) { drawStatic(); }
+        else {
+          step();
+          document.addEventListener('visibilitychange', () => { if (document.hidden) { if (raf) cancelAnimationFrame(raf); raf = null; } else if (!raf) { step(); } });
+          window.addEventListener('pointermove', e => { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+          window.addEventListener('pointerleave', () => { mouse.x = null; mouse.y = null; });
+        }
+      }
+
+      /* ---------- scroll fx: reveal, counters, skills, spy ---------- */
+      function animateCount(el) {
+        const target = parseFloat(el.dataset.count || '0'), suffix = el.dataset.suffix || '';
+        if (reduced) { el.textContent = target + suffix; return; }
+        const dur = 1500, t0 = performance.now();
+        (function tick(t) {
+          const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(target * e) + suffix;
+          if (p < 1) requestAnimationFrame(tick);
+        })(t0);
+      }
+      function initScrollFX() {
+        const revealEls = $$('[data-reveal]');
+        const counters = $$('[data-count]');
+        const grid = $('#skills-grid');
+        if ('IntersectionObserver' in window) {
+          const io = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in-view'); io.unobserve(en.target); } }); }, { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+          revealEls.forEach(el => io.observe(el));
+          const cio = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { animateCount(en.target); cio.unobserve(en.target); } }); }, { threshold: .5 });
+          counters.forEach(el => cio.observe(el));
+          if (grid) {
+            const sio = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { grid.classList.add('in-view'); $$('.fill', grid).forEach(f => { f.style.width = f.style.getPropertyValue('--val'); }); sio.disconnect(); } }); }, { threshold: .2 });
+            sio.observe(grid);
+          }
+          const links = $$('.nav-link'), map = {};
+          links.forEach(l => { const href = l.getAttribute('href') || ''; if (href.charAt(0) === '#') { const id = href.slice(1); (map[id] = map[id] || []).push(l); } });
+          const spy = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { links.forEach(l => l.classList.remove('active')); (map[en.target.id] || []).forEach(l => l.classList.add('active')); } }); }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+          Object.keys(map).forEach(id => { const s = document.getElementById(id); if (s) spy.observe(s); });
+        } else {
+          revealEls.forEach(el => el.classList.add('in-view'));
+          counters.forEach(el => { el.textContent = (el.dataset.count || '0') + (el.dataset.suffix || ''); });
+          if (grid) { grid.classList.add('in-view'); $$('.fill', grid).forEach(f => { f.style.width = f.style.getPropertyValue('--val'); }); }
+        }
+      }
+
+      /* ---------- typewriter ---------- */
+      function startTypewriter() {
+        const el = $('#typed'); if (!el) return;
+        const words = ['pixel-perfect interfaces', 'immersive 3D web worlds', 'bold brand identities', 'cinematic video edits'];
+        if (reduced) { el.textContent = words[0]; return; }
+        let wi = 0, ci = 0, del = false;
+        (function loop() {
+          const w = words[wi];
+          el.textContent = w.slice(0, ci);
+          let delay = del ? 38 : 72;
+          if (!del && ci === w.length) { delay = 1700; del = true; }
+          else if (del && ci === 0) { del = false; wi = (wi + 1) % words.length; delay = 350; }
+          else { ci += del ? -1 : 1; }
+          setTimeout(loop, delay);
+        })();
+      }
+
+      /* ---------- tilt & glow ---------- */
+      if (finePointer && !reduced) {
+        $$('.project-card').forEach(card => {
+          card.addEventListener('pointermove', e => {
+            const r = card.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+            card.style.setProperty('--mx', x + 'px'); card.style.setProperty('--my', y + 'px');
+            const rx = ((y / r.height) - .5) * -6, ry = ((x / r.width) - .5) * 6;
+            card.style.transform = 'perspective(900px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) translateY(-4px)';
+          });
+          card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+        });
+      }
+      if (finePointer) {
+        $$('.service-card,.social-card').forEach(card => {
+          card.addEventListener('pointermove', e => {
+            const r = card.getBoundingClientRect();
+            card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+            card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+          }, { passive: true });
+        });
+      }
+
+      /* ---------- project filters ---------- */
+      const filterBtns = $$('.filter-btn'), cards = $$('.project-card');
+      filterBtns.forEach(btn => btn.addEventListener('click', () => {
+        filterBtns.forEach(b => { const on = b === btn; b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); });
+        const f = btn.dataset.filter;
+        cards.forEach(c => {
+          const show = f === 'all' || c.dataset.cat === f;
+          c.classList.toggle('hide', !show);
+          if (show) { c.classList.remove('card-in'); void c.offsetWidth; c.classList.add('card-in'); }
+        });
+      }));
+
+      /* ---------- svg clone (unique gradient ids) ---------- */
+      function cloneSvg(svg, suffix) {
+        let html = svg.outerHTML;
+        const ids = []; const re = /id="([^"]+)"/g; let m;
+        while ((m = re.exec(html)) !== null) { ids.push(m[1]); }
+        ids.forEach(id => {
+          html = html.split('id="' + id + '"').join('id="' + id + suffix + '"');
+          html = html.split('url(#' + id + ')').join('url(#' + id + suffix + ')');
+          html = html.split('href="#' + id + '"').join('href="#' + id + suffix + '"');
+        });
+        const t = document.createElement('template'); t.innerHTML = html;
+        return t.content.firstElementChild;
+      }
+
+      /* ---------- modals ---------- */
+      let lastFocus = null;
+      function openModal(m) {
+        lastFocus = document.activeElement;
+        m.classList.add('open'); m.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+        const c = m.querySelector('.modal-close'); if (c) c.focus();
+      }
+      function closeModal(m) {
+        m.classList.remove('open'); m.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+      $$('.modal').forEach(m => m.addEventListener('click', e => { if (e.target.closest('[data-close]')) closeModal(m); }));
+
+      /* ---------- project case studies ---------- */
+      const PROJECTS = {
+        p1: {
+          title: 'NeoShop — Headless E-commerce', catLabel: 'Web Development', year: '2025', role: 'Lead Developer', client: 'NeoShop Inc.',
+          desc: 'A headless commerce experience rebuilt from the ground up: sub-second page loads, interactive 3D product previews and a frictionless one-page checkout. The redesign lifted conversion by 38% and cut bounce rate nearly in half.',
+          features: ['98+ Lighthouse performance score across all pages', 'Interactive WebGL product configurator with real-time materials', 'One-page Stripe checkout with Apple Pay & Google Pay', 'Full CMS integration — marketing ships pages without devs'],
+          stack: ['Next.js', 'TypeScript', 'Stripe', 'Three.js', 'Sanity CMS', 'Vercel']
+        },
+        p2: {
+          title: 'Pulse — Realtime Analytics', catLabel: 'Web Development', year: '2024', role: 'Frontend Architect', client: 'Pulse Data',
+          desc: 'A realtime analytics platform streaming 50,000 events per minute into living dashboards. Custom D3 visualizations, virtualized tables and a websocket layer keep everything smooth even under heavy load.',
+          features: ['Live charts rendering 50K events/min at 60fps', 'Custom D3 chart library with 14 visualization types', 'Role-based workspaces with shareable dashboard links', 'Dark-first design system with full keyboard navigation'],
+          stack: ['React', 'D3.js', 'WebSockets', 'Node.js', 'Redis', 'Tailwind CSS']
+        },
+        p3: {
+          title: 'Aurora — Brand Identity System', catLabel: 'Graphic Design', year: '2024', role: 'Brand Designer', client: 'Aurora Studio',
+          desc: 'A complete identity for a next-gen creative studio: a flexible gradient mark, a two-typeface system, motion guidelines and 60+ production-ready assets — from pitch decks to social templates.',
+          features: ['Adaptive logo system with 6 official lockups', 'Custom color architecture with accessibility-checked pairs', '60+ branded assets: decks, socials, stationery, merch', '26-page brand book with motion & usage guidelines'],
+          stack: ['Figma', 'Illustrator', 'Photoshop', 'After Effects']
+        },
+        p4: {
+          title: "Motion Reel '25 — 4K Showreel", catLabel: 'Video Editing', year: '2025', role: 'Editor & Colorist', client: 'Personal / Clients',
+          desc: 'A 90-second cinematic supercut of my strongest motion work — cut to a custom sound design pass, graded in a neon-noir palette and mastered in 4K. Featured on two design curation channels.',
+          features: ['Beat-synced editing with 60+ precision cuts', 'Custom motion titles & transitions in After Effects', 'Full color grade + sound design pass', 'Mastered in 4K with platform-specific exports'],
+          stack: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Audition']
+        },
+        p5: {
+          title: 'FitTrack — Fitness App UI', catLabel: 'UI/UX Design', year: '2024', role: 'Product Designer', client: 'FitTrack',
+          desc: 'End-to-end product design for a fitness companion app: research flows, 40+ high-fidelity screens, a tokenized design system and a clickable prototype that tested off the charts with beta users.',
+          features: ['40+ screens across onboarding, tracking & social', 'Tokenized design system with 120+ components', 'Gamified progress rings & streak mechanics', 'Interactive prototype validated with 25 beta users'],
+          stack: ['Figma', 'FigJam', 'Principle', 'Maze']
+        },
+        p6: {
+          title: 'CryptoLens — 3D Landing Page', catLabel: 'Web Development', year: '2025', role: 'Creative Developer', client: 'CryptoLens',
+          desc: 'An award-style landing page with scroll-driven WebGL scenes, particle fields and buttery GSAP choreography — engineered to hold a locked 60fps on mid-range phones, not just desktops.',
+          features: ['Scroll-driven 3D scenes with adaptive quality scaling', 'Custom shader particle system (12K particles)', '60fps on mid-range mobile devices', 'A/B-tested hero that lifted signups by 27%'],
+          stack: ['Three.js', 'GSAP', 'GLSL', 'Vite', 'TypeScript']
+        }
+      };
+      const pModal = $('#project-modal'), pContent = $('#project-modal-content');
+      cards.forEach(card => {
+        const open = () => {
+          const d = PROJECTS[card.dataset.project]; if (!d || !pModal || !pContent) return;
+          pContent.innerHTML =
+            '<div class="pm-media"></div>' +
+            '<div class="pm-body">' +
+            '<span class="pm-cat">' + d.catLabel + '</span>' +
+            '<h3 id="pm-title">' + d.title + '</h3>' +
+            '<p>' + d.desc + '</p>' +
+            '<div class="pm-meta"><div><span>Year</span><strong>' + d.year + '</strong></div><div><span>Role</span><strong>' + d.role + '</strong></div><div><span>Client</span><strong>' + d.client + '</strong></div></div>' +
+            '<h4>Highlights</h4>' +
+            '<ul class="pm-feats">' + d.features.map(f => '<li>' + f + '</li>').join('') + '</ul>' +
+            '<div class="pm-stack">' + d.stack.map(s => '<span>' + s + '</span>').join('') + '</div>' +
+            '<div class="pm-actions"><button class="btn btn-primary" id="pm-cta">Start a similar project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="btn btn-ghost" data-close>Close</button></div>' +
+            '</div>';
+          const svg = card.querySelector('.card-media svg');
+          if (svg) pContent.querySelector('.pm-media').appendChild(cloneSvg(svg, '-pm'));
+          pModal.setAttribute('aria-labelledby', 'pm-title');
+          openModal(pModal);
+          $('#pm-cta').addEventListener('click', () => { closeModal(pModal); prefillSubject('Project inquiry: ' + d.title); });
+        };
+        card.addEventListener('click', open);
+        card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+      });
+
+      /* ---------- lightbox ---------- */
+      const tiles = $$('.tile'), lb = $('#lightbox'), lbStage = $('#lb-stage'), lbTitle = $('#lb-title'), lbCat = $('#lb-cat'), lbCount = $('#lb-count');
+      let lbIndex = 0;
+      function lbRender() {
+        const t = tiles[lbIndex]; if (!t) return;
+        lbStage.innerHTML = '';
+        const svg = t.querySelector('svg');
+        if (svg) lbStage.appendChild(cloneSvg(svg, '-lb'));
+        lbTitle.textContent = t.dataset.title || 'Artwork';
+        lbCat.textContent = t.dataset.cat || 'Design';
+        lbCount.textContent = (lbIndex + 1) + ' / ' + tiles.length;
+      }
+      function lbGo(dir) { lbIndex = (lbIndex + dir + tiles.length) % tiles.length; lbRender(); }
+      tiles.forEach((t, i) => {
+        const open = () => { lbIndex = i; lbRender(); openModal(lb); };
+        t.addEventListener('click', open);
+        t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+      });
+      const lbPrev = $('#lb-prev'), lbNext = $('#lb-next');
+      if (lbPrev) lbPrev.addEventListener('click', () => lbGo(-1));
+      if (lbNext) lbNext.addEventListener('click', () => lbGo(1));
+
+      /* ---------- keyboard: esc, focus trap, lightbox arrows ---------- */
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') { $$('.modal.open').forEach(closeModal); setMenu(false); }
+        const open = $('.modal.open');
+        if (!open) return;
+        if (open.id === 'lightbox') { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); }
+        if (e.key === 'Tab') {
+          const f = $$('button, a[href], input, textarea, [tabindex]:not([tabindex="-1"])', open).filter(el => !el.disabled && el.offsetParent !== null);
+          if (!f.length) return;
+          const first = f[0], last = f[f.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+
+      /* ---------- testimonials slider ---------- */
+      const track = $('#t-track');
+      if (track) {
+        const slides = $$('.t-card', track), dotsWrap = $('#t-dots');
+        let ti = 0, timer = null;
+        slides.forEach((_, i) => {
+          const d = document.createElement('button');
+          d.className = 't-dot'; d.setAttribute('aria-label', 'Go to testimonial ' + (i + 1));
+          d.addEventListener('click', () => { go(i); restart(); });
+          dotsWrap.appendChild(d);
+        });
+        const dots = $$('.t-dot', dotsWrap);
+        function go(i) { ti = (i + slides.length) % slides.length; track.style.transform = 'translateX(-' + (ti * 100) + '%)'; dots.forEach((d, j) => d.classList.toggle('active', j === ti)); }
+        function restart() { clearInterval(timer); if (!reduced) timer = setInterval(() => go(ti + 1), 6500); }
+        $('#t-prev').addEventListener('click', () => { go(ti - 1); restart(); });
+        $('#t-next').addEventListener('click', () => { go(ti + 1); restart(); });
+        const box = $('#testimonials');
+        box.addEventListener('mouseenter', () => clearInterval(timer));
+        box.addEventListener('mouseleave', restart);
+        go(0); restart();
+      }
+
+      /* ---------- prefill subject (quotes & case studies) ---------- */
+      const subjectInput = $('#subject');
+      function prefillSubject(text) {
+        if (subjectInput) { subjectInput.value = text; subjectInput.dispatchEvent(new Event('input')); }
+        const c = $('#contact');
+        if (c) c.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+        setTimeout(() => { const n = $('#name'); if (n) n.focus({ preventScroll: true }); }, 750);
+      }
+      $$('.quote-btn').forEach(b => b.addEventListener('click', () => prefillSubject('Service inquiry: ' + b.dataset.service)));
+
+      /* ---------- CV download ---------- */
+      const cvBtn = $('#cv-btn');
+      if (cvBtn) cvBtn.addEventListener('click', () => {
+        const cv = [
+          '==============================================',
+          '               AZEEM ZAID',
+          ' Creative Developer | Designer | Digital Creator',
+          '==============================================',
+          '',
+          'Email    : Azeemzaidppp@gmail.com',
+          'Website  : https://azeemzaid.dev',
+          'Location : kerala, india — working worldwide',
+          '',
+          'PROFILE',
+          '-------',
+          'Multidisciplinary creator with 5+ years of experience',
+          'shipping high-performance websites, brand identities and',
+          'cinematic video content for 60+ happy clients worldwide.',
+          '',
+          'CORE SKILLS',
+          '-----------',
+          'HTML & CSS .............. 96%',
+          'JavaScript / TypeScript . 92%',
+          'React / Next.js ......... 88%',
+          'UI/UX & Figma ........... 90%',
+          'Node.js & APIs .......... 84%',
+          'Graphic Design .......... 93%',
+          'Video Editing ........... 89%',
+          'Motion & 3D ............. 78%',
+          '',
+          'SELECTED PROJECTS',
+          '-----------------',
+          '* NeoShop — Headless e-commerce (+38% conversion)',
+          '* Pulse — Realtime analytics (50K events/min)',
+          '* Aurora — Complete brand identity system',
+          "* Motion Reel '25 — 4K cinematic showreel",
+          '* FitTrack — Fitness app UI (40+ screens)',
+          '* CryptoLens — WebGL landing page (60fps mobile)',
+          '',
+          'SERVICES',
+          '--------',
+          'Website Development · Graphic Design',
+          'Video Editing · Digital Creativity',
+          '',
+          'SOCIAL',
+          '------',
+          'Instagram / YouTube / GitHub / LinkedIn / X / Dribbble',
+          'Handle: @azeemeezz',
+          '',
+          'References available on request.'
+        ].join('\n');
+        const blob = new Blob([cv], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = 'Azeem-Zaid-CV.txt';
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        toast('CV downloaded — thanks for your interest!');
+      });
+
+      /* ---------- contact form ---------- */
+      const form = $('#contact-form');
+      const msgCount = $('#msg-count');
+      function updateCount() { if (msgCount) msgCount.textContent = $('#message').value.length + ' / 1000'; }
+      if (form) {
+        const fields = {
+          name: { el: $('#name'), err: $('#err-name'), test: v => v.trim().length >= 2, msg: 'Please enter your name (min 2 characters).' },
+          email: { el: $('#email'), err: $('#err-email'), test: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()), msg: 'Please enter a valid email address.' },
+          subject: { el: $('#subject'), err: $('#err-subject'), test: v => v.trim().length >= 3, msg: 'Subject must be at least 3 characters.' },
+          message: { el: $('#message'), err: $('#err-message'), test: v => v.trim().length >= 10, msg: 'Message must be at least 10 characters.' }
+        };
+        function setErr(f, msg) { f.err.textContent = msg; f.el.classList.toggle('invalid', !!msg); f.el.setAttribute('aria-invalid', String(!!msg)); }
+        function validateField(f) { const ok = f.test(f.el.value); setErr(f, ok ? '' : f.msg); return ok; }
+        Object.keys(fields).forEach(k => {
+          const f = fields[k];
+          f.el.addEventListener('input', () => { setErr(f, ''); if (f.el.id === 'message') updateCount(); });
+          f.el.addEventListener('blur', () => { if (f.el.value) validateField(f); });
+        });
+        updateCount();
+        form.addEventListener('submit', e => {
+          e.preventDefault();
+          if ($('#website').value) return; /* honeypot */
+          let ok = true, first = null;
+          Object.keys(fields).forEach(k => { const f = fields[k]; const v = validateField(f); if (!v && !first) first = f.el; ok = ok && v; });
+          if (!ok) { if (first) first.focus(); toast('Please fix the highlighted fields.', 'error'); return; }
+          const btn = $('#submit-btn');
+          btn.classList.add('loading'); btn.disabled = true;
+          setTimeout(() => {
+            btn.classList.remove('loading'); btn.disabled = false;
+            try {
+              const box = JSON.parse(localStorage.getItem('az-messages') || '[]');
+              box.push({ name: fields.name.el.value.trim(), email: fields.email.el.value.trim(), subject: fields.subject.el.value.trim(), message: fields.message.el.value.trim(), at: new Date().toISOString() });
+              localStorage.setItem('az-messages', JSON.stringify(box));
+            } catch (err) { }
+            form.reset(); updateCount();
+            const s = $('#form-success');
+            s.classList.add('show'); setTimeout(() => s.classList.remove('show'), 6500);
+            toast("Message sent! I'll reply within 24 hours.");
+          }, 1400);
+        });
+      }
+
+      /* ---------- footer year ---------- */
+      const yearEl = $('#year'); if (yearEl) yearEl.textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+
+</html>
